@@ -1,0 +1,204 @@
+\documentclass[11pt]{article}
+
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Meeting-to-Workflow}
+\rhead{Project Report}
+\cfoot{\thepage}
+
+\title{\vspace{-1cm}\textbf{Meeting-to-Workflow:}\\
+Distributed AI Meeting Intelligence and Workflow Automation Service}
+\author{Chetan Raj Mohnot\\
+\small Individual Project\\
+\small CSCI 4253/5253 -- Datacenter Scale Computing}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Meeting-to-Workflow is an asynchronous distributed service that converts a prerecorded meeting
+recording into a timestamped transcript and proposed action items and decisions. The system uses
+FastAPI, Celery, Redis, PostgreSQL, Docker Compose, Whisper, and Qwen3. A reviewer can inspect,
+correct, approve, and export the generated results. The project emphasizes distributed-system
+behavior around machine-learning inference: queue-based fan-out, retry-safe processing,
+idempotency, coordination, and cloud object storage. The complete pipeline runs locally and was
+deployed and tested on Google Compute Engine with Google Cloud Storage.
+\end{abstract}
+
+\textbf{Keywords:} distributed systems, speech recognition, meeting intelligence, Celery,
+FastAPI, Google Cloud, human-in-the-loop review
+
+\section{Project Goals}
+
+The goal was to build a service rather than simply run an existing transcription tool. Given an
+MP3 or WAV recording, the service should accept the request without blocking, process the audio
+asynchronously, and provide useful workflow outputs. The concrete goals were:
+
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+    \item accept and validate an audio upload and immediately return a meeting/job identifier;
+    \item normalize and split long audio into overlapping chunks;
+    \item transcribe chunks in parallel using Whisper and merge their results;
+    \item extract proposed action items and decisions using a small language model;
+    \item validate model output against the transcript and mark all results for human review;
+    \item tolerate duplicate, delayed, and retried worker messages; and
+    \item support review, approval, and CSV/JSON export through a simple dashboard.
+\end{enumerate}
+
+\section{System Architecture}
+
+Figure~\ref{fig:architecture} shows the request path. The Streamlit dashboard is a client of the
+FastAPI service. The API stores durable state in PostgreSQL, places work on Redis-backed Celery
+queues, and stores audio and intermediate artifacts in local storage or Google Cloud Storage.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  node distance=7mm and 10mm,
+  box/.style={draw, rounded corners, align=center, minimum width=27mm, minimum height=9mm, font=\small},
+  store/.style={draw, cylinder, shape border rotate=90, aspect=0.25, align=center, minimum width=19mm, minimum height=10mm, font=\small},
+  arrow/.style={-{Latex[length=2mm]}, thick}
+]
+\node[box] (ui) {Streamlit\\dashboard};
+\node[box, right=of ui] (api) {FastAPI\\REST API};
+\node[box, right=of api] (queue) {Redis + Celery\\queues};
+\node[box, right=of queue] (coord) {Coordinator\\worker};
+\node[box, below=of coord] (asr) {ASR worker\\pool (Whisper)};
+\node[box, below=of queue] (llm) {LLM worker\\(Qwen3)};
+\node[store, below=of api] (db) {PostgreSQL};
+\node[store, below=of ui] (obj) {Object\\storage};
+\draw[arrow] (ui) -- node[above,font=\scriptsize]{HTTP} (api);
+\draw[arrow] (api) -- (queue);
+\draw[arrow] (queue) -- (coord);
+\draw[arrow] (coord) -- (asr);
+\draw[arrow] (asr) -- (llm);
+\draw[arrow] (api) -- (db);
+\draw[arrow] (api) -- (obj);
+\draw[arrow] (coord) -- (obj);
+\draw[arrow] (asr) -- (db);
+\draw[arrow] (llm) -- (db);
+\end{tikzpicture}
+\caption{Logical architecture and asynchronous processing path.}
+\label{fig:architecture}
+\end{figure}
+
+The lifecycle is \texttt{queued}, \texttt{preprocessing}, \texttt{transcribing},
+\texttt{stitching}, \texttt{extracting}, \texttt{ready\_for\_review}, and finally
+\texttt{completed}; failures retain an actionable error message. The same Compose stack runs on a
+GCE virtual machine. In the cloud configuration, the VM uses its service account to access a GCS
+bucket, avoiding a service-account key file.
+
+\section{Components and Design Rationale}
+
+Table~\ref{tab:components} summarizes the major components. Each component handles actual work
+in the request path rather than being included only for demonstration.
+
+\begin{table}[ht]
+\centering
+\caption{System components and their roles.}
+\label{tab:components}
+\small
+\begin{tabular}{p{0.20\linewidth} p{0.34\linewidth} p{0.36\linewidth}}
+\toprule
+\textbf{Component} & \textbf{Purpose} & \textbf{Interaction and trade-off} \\
+\midrule
+FastAPI/Uvicorn & Non-blocking upload, status, review, and export API. & Sends work to Celery and reads/writes PostgreSQL and object storage. Simple HTTP integration, but requires asynchronous job status handling. \\
+Redis/Celery & Broker and independently scalable task queues. & Routes preprocessing, transcription, coordination, and extraction messages. Provides fan-out and retry behavior, but introduces operational queue monitoring. \\
+PostgreSQL/SQLAlchemy & Durable meeting, chunk, transcript, and review state. & Stores results and enforces compare-and-set status transitions. More reliable than process memory, but requires schema and migration management. \\
+Whisper ASR & Converts audio chunks into timestamped text. & ASR workers consume chunk messages and write transcript artifacts. Accuracy and model memory improve over simple rules, but CPU inference is expensive. \\
+Qwen3 LLM & Produces proposed tasks and decisions from transcript windows. & LLM worker writes validated suggestions to PostgreSQL. It adds useful semantic extraction but is slower and needs significant memory. \\
+Storage & Holds recordings, chunks, transcripts, and exports. & Local volumes support development; GCS provides cloud durability. Object storage scales well, but artifacts require naming and cleanup conventions. \\
+Docker/Compose & Packages the API, UI, database, broker, and workers. & Enables reproducible local and VM deployment. Containers simplify setup but do not replace production orchestration. \\
+JSON/Pydantic & Encodes versioned, validated task messages and model results. & Rejects malformed or unknown fields at boundaries. Validation adds safety but does not guarantee semantic correctness. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Reliability and Coordination}
+
+Celery uses late acknowledgements so a worker failure can cause unfinished work to be retried.
+Tasks are idempotent: deterministic object keys overwrite the same artifacts, and chunk completion
+is recorded with a Redis set rather than an incrementing counter. A Redis lock serializes the
+``all chunks complete'' check. PostgreSQL compare-and-set updates then ensure that only one worker
+advances a stage, even when messages arrive out of order or are delivered more than once. These
+choices address the main distributed failure modes without requiring a separate orchestration
+service.
+
+\subsection{Human Review and Validation}
+
+The language model is not trusted directly. Proposed owners and deadlines must be grounded in the
+transcript, timestamps are snapped to real transcript segments, duplicate restatements are merged,
+and every item begins in \texttt{needs\_review}. The dashboard allows a reviewer to edit, approve,
+or reject suggestions before exporting approved items. This makes the system useful despite the
+precision limitations of small CPU-hosted language models.
+
+\section{Implementation and Deployment}
+
+The repository is available at
+\href{https://github.com/Dark102102/distributed-ai-meeting-intelligence}{github.com/Dark102102/distributed-ai-meeting-intelligence}.
+Local execution uses Docker Compose and exposes the API on port 8000 and the dashboard on port
+8501. The first model startup downloads Hugging Face weights into a persistent cache volume. The
+cloud deployment uses a Compute Engine VM running the same Compose services and GCS for object
+storage. The VM was intentionally stopped after testing to avoid unnecessary compute charges;
+the persistent disk, bucket, and code remain available for a later demonstration.
+
+\section{Testing and Evaluation}
+
+The automated test suite contains 72 passing tests and runs without Docker using SQLite,
+fakeredis, local storage, and Celery eager mode. Tests cover upload validation, audio chunking,
+overlap-aware stitching, duplicate and out-of-order deliveries, compare-and-set transitions,
+distributed locks, malformed model output, transcript grounding, review, and export.
+
+The project also includes four synthetic meetings with labelled action items, decisions, and
+negative examples. Text-to-speech creates reproducible multi-voice audio, allowing the source
+script to serve as the reference transcript. The synthetic data is useful for repeatable testing
+but is a limitation: performance may be better than on spontaneous real meetings.
+
+On the benchmark data, Whisper base achieved a reported 3.2\% WER at approximately 7.6 CPU
+seconds per audio minute. For extraction, the Qwen3-1.7B configuration achieved 0.70 precision
+and 0.89 recall for action items, and 0.96 precision and 0.80 recall for decisions. Extraction
+took approximately 122 seconds per benchmark meeting on the reference Apple M2 CPU run. Recall
+was prioritized because a human reviewer can reject an extra suggestion more easily than recover a
+missed action item.
+
+An end-to-end cloud smoke test processed real audio through upload, chunk transcription, stitching,
+LLM extraction, review, and export. The deployment therefore exercised the API, queues, database,
+workers, object storage, and dashboard together.
+
+\section{Capabilities and Limitations}
+
+The final service supports 5--15 minute prerecorded meetings, asynchronous progress reporting,
+parallel chunk processing, transcript review, and approved CSV/JSON export. ASR workers can be
+scaled independently with Docker Compose, making queue depth and model inference time visible
+bottlenecks. The LLM worker is the primary latency and memory bottleneck; CPU inference can also
+make long recordings slow. The system is a course-scale prototype rather than a production service:
+it has one VM, no authentication or multi-tenant isolation, no high-availability database, and
+limited observability. GCS and the durable database preserve artifacts, but VM failure still
+requires restarting the deployment.
+
+\section{Conclusion}
+
+Meeting-to-Workflow demonstrates a complete distributed ML workflow instead of a single-model
+script. The API, message queues, database, key-value store, lock, containers, cloud storage, and
+validated JSON boundaries contribute directly to the processing path. The final design combines
+parallelism with explicit coordination and human review, providing a practical foundation for
+future improvements such as authentication, a managed queue/database, GPU workers, and testing on
+larger real-world meeting corpora.
+
+\end{document}
