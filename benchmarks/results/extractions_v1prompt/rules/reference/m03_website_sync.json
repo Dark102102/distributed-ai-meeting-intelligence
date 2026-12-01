@@ -1,0 +1,56 @@
+{
+  "model": "rules",
+  "transcript_source": "reference",
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Finish the final copy for the product pages\", \"owner\": \"Elena\", \"due_date_text\": \"next Tuesday\", \"source_start_seconds\": 11.54, \"source_end_seconds\": 16.17}, {\"description\": \"Compress the images on the home page and measure the load time again\", \"owner\": \"Raj\", \"due_date_text\": null, \"source_start_seconds\": 30.56, \"source_end_seconds\": 37.31}, {\"description\": \"Fix the analytics tracking code after the images\", \"owner\": \"Raj\", \"due_date_text\": null, \"source_start_seconds\": 80.76, \"source_end_seconds\": 85.64}], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Finish the final copy for the product pages",
+      "owner": "Elena",
+      "due_date": null,
+      "due_date_text": "next Tuesday",
+      "source_start_seconds": 11.54,
+      "source_end_seconds": 16.17,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Compress the images on the home page and measure the load time again",
+      "owner": "Raj",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 30.56,
+      "source_end_seconds": 37.31,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Fix the analytics tracking code after the images",
+      "owner": "Raj",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 80.76,
+      "source_end_seconds": 85.64,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 3,
+    "actions_expected": 5,
+    "actions_matched": 3,
+    "action_precision": 1.0,
+    "action_recall": 0.6,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.6666666666666666,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

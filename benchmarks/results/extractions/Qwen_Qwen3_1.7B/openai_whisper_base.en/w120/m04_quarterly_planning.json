@@ -1,0 +1,275 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 120,
+  "timing": {
+    "windows": "3",
+    "extract_seconds": "313.2",
+    "model_load_seconds": "302.3"
+  },
+  "raw_outputs": [
+    "{\"actions\": [\n  {\"description\": \"Summarize where things stand on onboarding\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 14.5},\n  {\"description\": \"Bring onboarding down to three days\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 29.0},\n  {\"description\": \"Fix the data import tool\", \"owner\": \"Marcus\", \"due_date_text\": \"19th of December\", \"source_start_seconds\": 48.1},\n  {\"description\": \"Write a step-by-step setup guide\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 59.0},\n  {\"description\": \"Share first draft of setup guide by next Monday\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 66.0},\n  {\"description\": \"Record short video for each setup step\", \"owner\": \"Laina\", \"due_date_text\": null, \"source_start_seconds\": 73.6},\n  {\"description\": \"Revisit videos in January\", \"owner\": \"Laina\", \"due_date_text\": null, \"source_start_seconds\": 83.7},\n  {\"description\": \"Decide written setup guide comes first\", \"owner\": \"Laina\", \"due_date_text\": null, \"source_start_seconds\": 86.4}\n], \"decisions\": [{\"description\": \"Move analytics database to smaller servers\", \"source_start_seconds\": 112.4}, {\"description\": \"Decide written setup guide comes first\", \"source_start_seconds\": 86.4}]}",
+    "{\"actions\": [\n  {\"description\": \"Resize the analytics database servers\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 125.4},\n  {\"description\": \"Set up automatic shutdown for the test environments\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 130.6},\n  {\"description\": \"Prepare a short cost report every month\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 146.9},\n  {\"description\": \"Send the first monthly cost report on January 5\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 153.9},\n  {\"description\": \"Let the sales team know about the change before the weekend\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 142.8},\n  {\"description\": \"Send an email to the sales team on Thursday\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 142.8},\n  {\"description\": \"Write a hill particle that explains how to request a password reset\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 199.6},\n  {\"description\": \"Publish that health article by Friday\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 202.8},\n  {\"description\": \"Build a self-service password reset page this quarter\", \"owner\": \"Laina\", \"due_date_text\": null, \"source_start_seconds\": 177.8},\n  {\"description\": \"Take the password reset page, I can have it ready by the end of January\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 187.8},\n  {\"description\": \"Write a hill particle that explains how to request a password reset\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 199.6},\n  {\"description\": \"Own the password reset page\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 188.2},\n  {\"description\": \"Hire one data engineer and one front end engineer\", \"owner\": \"Laina\", \"due_date_text\": null, \"source_start_seconds\": 233.6}\n], \"decisions\": [\n  {\"description\": \"Shut down the test environments outside working hours\", \"source_start_seconds\": 120.2},\n  {\"description\": \"Do both: resize the analytics database servers and set up the automatic shutdown for the test environments\", \"source_start_seconds\": 125.4},\n  {\"description\": \"Add a self-service password reset page to cut the backlog in half\", \"source_start_seconds\": 176.5},\n  {\"description\": \"Agreed to build a self-service password reset page this quarter\", \"source_start_seconds\": 177.8},\n  {\"description\": \"Hire one data engineer and one front end engineer\", \"source_start_seconds\": 233.6}\n]}",
+    "{\"actions\": [\n  {\"description\": \"Fix the import tool\", \"owner\": \"Laina\", \"due_date_text\": \"December 19th\", \"source_start_seconds\": 243.9},\n  {\"description\": \"Share the setup guide draft\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 254.2},\n  {\"description\": \"Build the password reset page\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 254.2},\n  {\"description\": \"Resize the database\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 254.2},\n  {\"description\": \"Set up the shutdown\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 254.2},\n  {\"description\": \"Send the monthly cost report\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 254.2},\n  {\"description\": \"Email the sales team\", \"owner\": \"Laina\", \"due_date_text\": null, \"source_start_seconds\": 312.9},\n  {\"description\": \"Publish the health article\", \"owner\": \"Laina\", \"due_date_text\": null, \"source_start_seconds\": 312.9},\n  {\"description\": \"Book the off-site\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 278.2},\n  {\"description\": \"Send the calendar invitation to the whole team\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 282.8}\n], \"decisions\": [\n  {\"description\": \"The offsite will be downtown on February 12\", \"source_start_seconds\": 272.9}\n]}"
+  ],
+  "actions": [
+    {
+      "description": "Summarize where things stand on onboarding",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 14.5,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Bring onboarding down to three days",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 29.0,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Fix the data import tool",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": "19th of December",
+      "source_start_seconds": 48.1,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Write a step-by-step setup guide",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": "next Monday",
+      "source_start_seconds": 59.0,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved",
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Record short video for each setup step",
+      "owner": "Laina",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 73.6,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate",
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Resize the analytics database servers",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 125.4,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate",
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Set up automatic shutdown for the test environments",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 130.6,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate",
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Let the sales team know about the change",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": "the weekend",
+      "source_start_seconds": 142.8,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved",
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Prepare a short cost report every month",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": "January 5",
+      "source_start_seconds": 146.9,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved",
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Build a self-service password reset page this quarter",
+      "owner": "Laina",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 177.8,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Take the password reset page, I can have it ready",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": "the end of January",
+      "source_start_seconds": 187.8,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved",
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Write a hill particle that explains how to request a password reset",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 199.6,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate",
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Publish that health article",
+      "owner": "Zoe",
+      "due_date": "2026-12-04",
+      "due_date_text": "Friday",
+      "source_start_seconds": 202.8,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Fix the import tool",
+      "owner": "Laina",
+      "due_date": "2026-12-19",
+      "due_date_text": "December 19th",
+      "source_start_seconds": 243.9,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Share the setup guide draft",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 254.2,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Book the off-site",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 278.2,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Send the calendar invitation to the whole team",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 282.8,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Email the sales team",
+      "owner": "Laina",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 312.9,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Publish the health article",
+      "owner": "Laina",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 312.9,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Decide written setup guide comes first",
+      "source_start_seconds": 86.4,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Move analytics database to smaller servers",
+      "source_start_seconds": 112.4,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Shut down the test environments outside working hours",
+      "source_start_seconds": 120.2,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Add a self-service password reset page to cut the backlog in half",
+      "source_start_seconds": 176.5,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Hire one data engineer and one front end engineer",
+      "source_start_seconds": 233.6,
+      "source_end_seconds": null
+    },
+    {
+      "description": "The offsite will be downtown on February 12",
+      "source_start_seconds": 272.9,
+      "source_end_seconds": null
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 19,
+    "actions_expected": 12,
+    "actions_matched": 9,
+    "action_precision": 0.47368421052631576,
+    "action_recall": 0.75,
+    "suggestions_wrongly_extracted": 1,
+    "owner_accuracy": 0.5555555555555556,
+    "due_text_accuracy": 0.3333333333333333,
+    "decisions_predicted": 5,
+    "decision_precision": 0.8,
+    "decision_recall": 1.0
+  }
+}

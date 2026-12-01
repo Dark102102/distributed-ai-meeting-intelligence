@@ -1,0 +1,112 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 120,
+  "timing": {
+    "windows": "2",
+    "extract_seconds": "64.0",
+    "model_load_seconds": "13.0"
+  },
+  "raw_outputs": [
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Migrate the historical data\",\n      \"owner\": \"Alex\",\n      \"due_date_text\": \"Friday\",\n      \"source_start_seconds\": 12.0\n    },\n    {\n      \"description\": \"Move the search bar into the header\",\n      \"owner\": \"Priya\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 33.0\n    },\n    {\n      \"description\": \"Schedule a meeting with the support team\",\n      \"owner\": \"Sam\",\n      \"due_date_text\": \"this week\",\n      \"source_start_seconds\": 51.0\n    },\n    {\n      \"description\": \"Release the mobile data to the pilot customers\",\n      \"owner\": \"Jordan\",\n      \"due_date_text\": \"Wednesday\",\n      \"source_start_seconds\": 78.2\n    },\n    {\n      \"description\": \"Investigate the memory problem in the load testing environment\",\n      \"owner\": \"Alex\",\n      \"due_date_text\": \"Thursday\",\n      \"source_start_seconds\": 88.2\n    }\n  ],\n  \"decisions\": [\n    {\n      \"description\": \"Hire the second candidate\",\n      \"owner\": \"Alex\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 100.2\n    }\n  ]\n}",
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Update the documentation\",\n      \"owner\": null,\n      \"due_date_text\": \"next sprint\",\n      \"source_start_seconds\": 123.0\n    },\n    {\n      \"description\": \"Prepare the budget summary\",\n      \"owner\": \"I\",\n      \"due_date_text\": \"December 4\",\n      \"source_start_seconds\": 135.0\n    },\n    {\n      \"description\": \"Send the mobile team's cloud costs\",\n      \"owner\": \"Sam\",\n      \"due_date_text\": \"Wednesday\",\n      \"source_start_seconds\": 138.0\n    }\n  ],\n  \"decisions\": []\n}"
+  ],
+  "actions": [
+    {
+      "description": "Migrate the historical data",
+      "owner": "Alex",
+      "due_date": "2026-11-27",
+      "due_date_text": "Friday",
+      "source_start_seconds": 12.0,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Move the search bar into the header",
+      "owner": "Priya",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 33.0,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Schedule a meeting with the support team",
+      "owner": "Sam",
+      "due_date": null,
+      "due_date_text": "this week",
+      "source_start_seconds": 51.0,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Release the mobile data to the pilot customers",
+      "owner": "Jordan",
+      "due_date": "2026-11-25",
+      "due_date_text": "Wednesday",
+      "source_start_seconds": 78.2,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Investigate the memory problem in the load testing environment",
+      "owner": "Alex",
+      "due_date": "2026-11-26",
+      "due_date_text": "Thursday",
+      "source_start_seconds": 88.2,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Update the documentation",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": "next sprint",
+      "source_start_seconds": 123.0,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved",
+        "missing_owner"
+      ]
+    },
+    {
+      "description": "Prepare the budget summary",
+      "owner": null,
+      "due_date": "2026-12-04",
+      "due_date_text": "December 4",
+      "source_start_seconds": 135.0,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_owner",
+        "owner_unclear"
+      ]
+    },
+    {
+      "description": "Send the mobile team's cloud costs",
+      "owner": "Sam",
+      "due_date": "2026-11-25",
+      "due_date_text": "Wednesday",
+      "source_start_seconds": 138.0,
+      "source_end_seconds": null,
+      "flags": []
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 8,
+    "actions_expected": 7,
+    "actions_matched": 4,
+    "action_precision": 0.5,
+    "action_recall": 0.5714285714285714,
+    "suggestions_wrongly_extracted": 2,
+    "owner_accuracy": 0.25,
+    "due_text_accuracy": 1.0,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "m03_website_sync",
+  "title": "Website project sync (4 speakers, suggestions that are not tasks, no meeting date)",
+  "meeting_date": null,
+  "duration_seconds": 91.36,
+  "lines": [
+    {
+      "speaker": "Chris",
+      "start": 0.5,
+      "end": 5.59,
+      "text": "Thanks for joining the marketing website sync. Let's start with the launch timeline."
+    },
+    {
+      "speaker": "Elena",
+      "start": 6.19,
+      "end": 10.94,
+      "text": "The content is about eighty percent done. The product pages still need final copy."
+    },
+    {
+      "speaker": "Chris",
+      "start": 11.54,
+      "end": 16.17,
+      "text": "Elena, please finish the final copy for the product pages by next Tuesday."
+    },
+    {
+      "speaker": "Elena",
+      "start": 16.77,
+      "end": 17.71,
+      "text": "I can do that."
+    },
+    {
+      "speaker": "Raj",
+      "start": 18.31,
+      "end": 24.17,
+      "text": "On the engineering side, the site is slow on mobile. Image sizes are the main problem."
+    },
+    {
+      "speaker": "Hannah",
+      "start": 24.77,
+      "end": 29.96,
+      "text": "Maybe we should try a content delivery network. I'm not sure it's worth the cost, though."
+    },
+    {
+      "speaker": "Chris",
+      "start": 30.56,
+      "end": 37.31,
+      "text": "Let's not decide on that today. Raj, could you compress the images on the home page and measure the load time again?"
+    },
+    {
+      "speaker": "Raj",
+      "start": 37.91,
+      "end": 43.46,
+      "text": "Yes, I'll compress the home page images and share the new load times by the end of the week."
+    },
+    {
+      "speaker": "Hannah",
+      "start": 44.06,
+      "end": 47.44,
+      "text": "I wonder if we should also translate the site into Spanish."
+    },
+    {
+      "speaker": "Chris",
+      "start": 48.04,
+      "end": 51.25,
+      "text": "That's a good question for next quarter. Not now."
+    },
+    {
+      "speaker": "Chris",
+      "start": 51.85,
+      "end": 56.6,
+      "text": "For the launch date, we agreed to launch the new website on January 15."
+    },
+    {
+      "speaker": "Hannah",
+      "start": 57.2,
+      "end": 60.12,
+      "text": "Then I'll need to update the press release with the new date."
+    },
+    {
+      "speaker": "Chris",
+      "start": 60.72,
+      "end": 64.78,
+      "text": "Yes, Hannah, please update the press release with the launch date."
+    },
+    {
+      "speaker": "Elena",
+      "start": 65.38,
+      "end": 69.47,
+      "text": "Should someone check the legal text in the footer? It hasn't been reviewed in a year."
+    },
+    {
+      "speaker": "Chris",
+      "start": 70.07,
+      "end": 73.9,
+      "text": "Good catch. I'll ask the legal team to review the footer text."
+    },
+    {
+      "speaker": "Raj",
+      "start": 74.5,
+      "end": 80.16,
+      "text": "One more thing. The analytics dashboard is broken. I think it's a tracking code issue."
+    },
+    {
+      "speaker": "Chris",
+      "start": 80.76,
+      "end": 85.64,
+      "text": "Okay. Raj, please fix the analytics tracking code after the images."
+    },
+    {
+      "speaker": "Raj",
+      "start": 86.24,
+      "end": 86.79,
+      "text": "Got it."
+    },
+    {
+      "speaker": "Chris",
+      "start": 87.39,
+      "end": 90.76,
+      "text": "Great. Thanks everyone, see you next week."
+    }
+  ],
+  "reference_text": "Thanks for joining the marketing website sync. Let's start with the launch timeline. The content is about eighty percent done. The product pages still need final copy. Elena, please finish the final copy for the product pages by next Tuesday. I can do that. On the engineering side, the site is slow on mobile. Image sizes are the main problem. Maybe we should try a content delivery network. I'm not sure it's worth the cost, though. Let's not decide on that today. Raj, could you compress the images on the home page and measure the load time again? Yes, I'll compress the home page images and share the new load times by the end of the week. I wonder if we should also translate the site into Spanish. That's a good question for next quarter. Not now. For the launch date, we agreed to launch the new website on January 15. Then I'll need to update the press release with the new date. Yes, Hannah, please update the press release with the launch date. Should someone check the legal text in the footer? It hasn't been reviewed in a year. Good catch. I'll ask the legal team to review the footer text. One more thing. The analytics dashboard is broken. I think it's a tracking code issue. Okay. Raj, please fix the analytics tracking code after the images. Got it. Great. Thanks everyone, see you next week.",
+  "expected": {
+    "actions": [
+      {
+        "description": "Finish the final copy for the product pages",
+        "owner": "Elena",
+        "due_date_text": "next Tuesday"
+      },
+      {
+        "description": "Compress the home page images and share the new load times",
+        "owner": "Raj",
+        "due_date_text": "the end of the week"
+      },
+      {
+        "description": "Update the press release with the launch date",
+        "owner": "Hannah",
+        "due_date_text": null
+      },
+      {
+        "description": "Ask the legal team to review the footer text",
+        "owner": "Chris",
+        "due_date_text": null
+      },
+      {
+        "description": "Fix the analytics tracking code",
+        "owner": "Raj",
+        "due_date_text": null
+      }
+    ],
+    "not_actions": [
+      "Try a content delivery network",
+      "Translate the site into Spanish"
+    ],
+    "decisions": [
+      "Launch the new website on January 15"
+    ],
+    "optional_decisions": []
+  }
+}

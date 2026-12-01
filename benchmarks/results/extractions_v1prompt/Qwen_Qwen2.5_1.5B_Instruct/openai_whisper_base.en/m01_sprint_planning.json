@@ -1,0 +1,52 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "transcript_source": "openai/whisper-base.en",
+  "raw_outputs": [
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Alex finishes the database migration by Friday\",\n      \"owner\": \"Alex\",\n      \"due_date_text\": \"Friday\",\n      \"source_start_seconds\": 12.2\n    },\n    {\n      \"description\": \"Priya schedules the support team meeting\",\n      \"owner\": \"Priya\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 43.9\n    },\n    {\n      \"description\": \"Sam writes the release notes and sends the cloud costs\",\n      \"owner\": \"Sam\",\n      \"due_date_text\": \"Wednesday\",\n      \"source_start_seconds\": 154.3\n    }\n  ],\n  \"decisions\": []\n}"
+  ],
+  "actions": [
+    {
+      "description": "Alex finishes the database migration by Friday",
+      "owner": "Alex",
+      "due_date": "2026-11-27",
+      "due_date_text": "Friday",
+      "source_start_seconds": 12.2,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Priya schedules the support team meeting",
+      "owner": "Priya",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 43.9,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Sam writes the release notes and sends the cloud costs",
+      "owner": "Sam",
+      "due_date": "2026-11-25",
+      "due_date_text": "Wednesday",
+      "source_start_seconds": 154.3,
+      "source_end_seconds": null,
+      "flags": []
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 3,
+    "actions_expected": 7,
+    "actions_matched": 3,
+    "action_precision": 1.0,
+    "action_recall": 0.42857142857142855,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.6666666666666666,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

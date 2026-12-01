@@ -1,0 +1,116 @@
+{
+  "model": "openai/whisper-tiny.en",
+  "audio": "m03_website_sync.mp3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.24,
+      "text": "Thanks for joining the marketing website sync, let's start with the launch timeline."
+    },
+    {
+      "start": 6.24,
+      "end": 11.16,
+      "text": "The content is about 80% done, the product pages still need final copy."
+    },
+    {
+      "start": 11.16,
+      "end": 16.76,
+      "text": "Elena, please finish the final copy for the product pages by next Tuesday."
+    },
+    {
+      "start": 16.76,
+      "end": 18.48,
+      "text": "I can do that."
+    },
+    {
+      "start": 18.48,
+      "end": 25.08,
+      "text": "On the engineering side, the site is slow on mobile, image sizes are the main problem."
+    },
+    {
+      "start": 25.08,
+      "end": 29.96,
+      "text": "Maybe we should try a content delivery network, I'm not sure it's worth the cost, though."
+    },
+    {
+      "start": 29.96,
+      "end": 35.76,
+      "text": "Let's not decide on that today, Raj, could you compress the images on the home page and"
+    },
+    {
+      "start": 35.76,
+      "end": 37.72,
+      "text": "measure the load time again?"
+    },
+    {
+      "start": 37.72,
+      "end": 43.24,
+      "text": "Yes, I'll compress the home page images and share the new load times by the end of the"
+    },
+    {
+      "start": 43.24,
+      "end": 44.24,
+      "text": "week."
+    },
+    {
+      "start": 44.24,
+      "end": 48.24,
+      "text": "I wonder if we should also translate the site into Spanish."
+    },
+    {
+      "start": 48.24,
+      "end": 51.96,
+      "text": "That's a good question for next quarter, not now."
+    },
+    {
+      "start": 51.96,
+      "end": 57.32,
+      "text": "For the launch date, we agreed to launch the new website on the 15th of January."
+    },
+    {
+      "start": 57.32,
+      "end": 60.0,
+      "text": "I'll need to update the press release with the new day."
+    },
+    {
+      "start": 58.0,
+      "end": 60.56,
+      "text": "update the press release with the new date."
+    },
+    {
+      "start": 60.56,
+      "end": 65.52,
+      "text": "Yes, Hannah, please update the press release with the launch date."
+    },
+    {
+      "start": 65.52,
+      "end": 70.2,
+      "text": "Should someone check the legal text in the footer, it hasn't been reviewed in a year."
+    },
+    {
+      "start": 70.2,
+      "end": 74.68,
+      "text": "Good catch, I'll ask the legal team to review the footer text."
+    },
+    {
+      "start": 74.68,
+      "end": 80.44,
+      "text": "One more thing, the analytics dashboard is broken, I think it's a tracking code issue."
+    },
+    {
+      "start": 80.44,
+      "end": 86.4,
+      "text": "Okay, Raj, please fix the analytics tracking code after the images."
+    },
+    {
+      "start": 86.4,
+      "end": 87.4,
+      "text": "Got it."
+    },
+    {
+      "start": 87.4,
+      "end": 90.76,
+      "text": "Great! Thanks everyone! See you next week!"
+    }
+  ]
+}

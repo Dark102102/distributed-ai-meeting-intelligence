@@ -1,0 +1,153 @@
+# Local / single-VM deployment of the whole service.
+#   docker compose up -d --build
+#   docker compose up -d --scale asr-worker=4     # more transcription capacity
+name: meetflow
+
+x-app: &app
+  build:
+    context: .
+    target: app
+  image: meetflow-app:latest
+  restart: unless-stopped
+  environment: &app-env
+    DATABASE_URL: postgresql+psycopg://meetflow:${POSTGRES_PASSWORD:-meetflow}@postgres:5432/meetflow
+    REDIS_URL: redis://redis:6379/0
+    STORAGE_BACKEND: ${STORAGE_BACKEND:-local}
+    LOCAL_STORAGE_DIR: /data/storage
+    GCS_BUCKET: ${GCS_BUCKET:-}
+    INFERENCE_BACKEND: ${INFERENCE_BACKEND:-hf}
+    FAKE_TRANSCRIBE_DELAY_SECONDS: ${FAKE_TRANSCRIBE_DELAY_SECONDS:-0}
+    FAKE_EXTRACT_DELAY_SECONDS: ${FAKE_EXTRACT_DELAY_SECONDS:-0}
+    ASR_MODEL: ${ASR_MODEL:-openai/whisper-base.en}
+    LLM_MODEL: ${LLM_MODEL:-Qwen/Qwen3-1.7B}
+    LLM_DTYPE: ${LLM_DTYPE:-float32}
+    LLM_MAX_NEW_TOKENS: ${LLM_MAX_NEW_TOKENS:-1024}
+    EXTRACT_WINDOW_SECONDS: ${EXTRACT_WINDOW_SECONDS:-120}
+    MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-100}
+    MIN_DURATION_SECONDS: ${MIN_DURATION_SECONDS:-10}
+    MAX_DURATION_SECONDS: ${MAX_DURATION_SECONDS:-960}
+    CHUNK_SECONDS: ${CHUNK_SECONDS:-60}
+    CHUNK_OVERLAP_SECONDS: ${CHUNK_OVERLAP_SECONDS:-2}
+    BROKER_VISIBILITY_TIMEOUT: ${BROKER_VISIBILITY_TIMEOUT:-900}
+    LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  volumes:
+    - storage:/data/storage
+  depends_on:
+    postgres:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+
+# Model workers: PyTorch image + a shared volume that caches downloaded model weights.
+x-ml: &ml
+  <<: *app
+  build:
+    context: .
+    target: ml
+  image: meetflow-ml:latest
+  volumes:
+    - storage:/data/storage
+    - hf-cache:/models
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: meetflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-meetflow}
+      POSTGRES_DB: meetflow
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:55432:5432"   # for psql debugging from the host only
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U meetflow -d meetflow"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    # Append-only file: queued messages survive a Redis restart.
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redisdata:/data
+    ports:
+      - "127.0.0.1:56379:6379"   # for redis-cli debugging from the host only
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    <<: *app
+    environment:
+      <<: *app-env
+      SERVICE_NAME: api
+    command: ["uvicorn", "meetflow.api.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "2"]
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # Review dashboard: a pure client of the REST API.
+  ui:
+    build:
+      context: .
+      target: ui
+    image: meetflow-ui:latest
+    restart: unless-stopped
+    environment:
+      API_URL: http://api:8000
+      SERVICE_NAME: ui
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # Preprocessing (ffmpeg + chunking) and the stitch/coordination step.
+  worker:
+    <<: *app
+    environment:
+      <<: *app-env
+      SERVICE_NAME: coordinator
+    command: ["celery", "-A", "meetflow.worker.celery_app:celery_app", "worker",
+              "-Q", "preprocess,coordinate", "-n", "coord@%h",
+              "--concurrency", "${COORD_CONCURRENCY:-2}", "--loglevel", "INFO"]
+
+  # Speech recognition, one chunk at a time per process. Scale with --scale asr-worker=N.
+  asr-worker:
+    <<: *ml
+    environment:
+      <<: *app-env
+      SERVICE_NAME: asr-worker
+      PRELOAD_MODELS: asr
+      TORCH_THREADS: ${ASR_TORCH_THREADS:-2}
+    command: ["celery", "-A", "meetflow.worker.celery_app:celery_app", "worker",
+              "-Q", "transcribe", "-n", "asr@%h",
+              "--concurrency", "${ASR_CONCURRENCY:-1}", "--loglevel", "INFO"]
+
+  # Action/decision extraction with the language model.
+  llm-worker:
+    <<: *ml
+    environment:
+      <<: *app-env
+      SERVICE_NAME: llm-worker
+      PRELOAD_MODELS: llm
+      TORCH_THREADS: ${LLM_TORCH_THREADS:-4}
+    command: ["celery", "-A", "meetflow.worker.celery_app:celery_app", "worker",
+              "-Q", "extract", "-n", "llm@%h",
+              "--concurrency", "${LLM_CONCURRENCY:-1}", "--loglevel", "INFO"]
+
+volumes:
+  pgdata:
+  redisdata:
+  storage:
+  hf-cache:

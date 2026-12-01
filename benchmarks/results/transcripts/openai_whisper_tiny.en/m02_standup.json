@@ -1,0 +1,71 @@
+{
+  "model": "openai/whisper-tiny.en",
+  "audio": "m02_standup.mp3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.34,
+      "text": "Quick stand up today, ummmer, you go first."
+    },
+    {
+      "start": 4.34,
+      "end": 6.76,
+      "text": "Yesterday I fixed the login timeout bug."
+    },
+    {
+      "start": 6.76,
+      "end": 10.08,
+      "text": "Today I'm working on the password reset emails."
+    },
+    {
+      "start": 10.08,
+      "end": 13.6,
+      "text": "Is the resident email feature on track for Thursday?"
+    },
+    {
+      "start": 13.6,
+      "end": 17.52,
+      "text": "Yes I will finish the password reset emails by Thursday."
+    },
+    {
+      "start": 17.52,
+      "end": 23.36,
+      "text": "I'm blocked on the payment integration, I still don't have the API keys from the vendor."
+    },
+    {
+      "start": 23.36,
+      "end": 28.56,
+      "text": "Okay, I will contact the vendor today and ask for the API keys."
+    },
+    {
+      "start": 28.56,
+      "end": 33.56,
+      "text": "Thanks, in the meantime I'll write the unitists for the payment module."
+    },
+    {
+      "start": 33.56,
+      "end": 40.56,
+      "text": "Sounds good, also, we decided to skip the Friday demo this week, since half the team is out."
+    },
+    {
+      "start": 40.56,
+      "end": 41.56,
+      "text": "Make sense?"
+    },
+    {
+      "start": 41.56,
+      "end": 47.56,
+      "text": "Grace, can you also review Omar's pull request for the lodge and fix by tomorrow?"
+    },
+    {
+      "start": 47.56,
+      "end": 50.56,
+      "text": "Sure, I'll review it by tomorrow."
+    },
+    {
+      "start": 50.56,
+      "end": 53.56,
+      "text": "Great, that's it, thanks everyone."
+    }
+  ]
+}

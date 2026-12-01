@@ -1,0 +1,32 @@
+{
+  "model": "rules",
+  "transcript_source": "reference",
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Also review Omar's pull request for the login fix\", \"owner\": \"Grace\", \"due_date_text\": \"tomorrow\", \"source_start_seconds\": 42.05, \"source_end_seconds\": 47.0}], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Also review Omar's pull request for the login fix",
+      "owner": "Grace",
+      "due_date": "2026-11-25",
+      "due_date_text": "tomorrow",
+      "source_start_seconds": 42.05,
+      "source_end_seconds": 47.0,
+      "flags": []
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 1,
+    "actions_expected": 4,
+    "actions_matched": 1,
+    "action_precision": 1.0,
+    "action_recall": 0.25,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 1.0,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

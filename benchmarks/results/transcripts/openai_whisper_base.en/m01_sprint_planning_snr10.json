@@ -1,0 +1,206 @@
+{
+  "model": "openai/whisper-base.en",
+  "audio": "m01_sprint_planning_snr10.mp3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Good morning everyone, let's get started with sprint planning, we have a lot to cover, so let's keep it moving."
+    },
+    {
+      "start": 7.0,
+      "end": 12.0,
+      "text": "First item is the database migration, Alex, where are we on that?"
+    },
+    {
+      "start": 12.0,
+      "end": 18.0,
+      "text": "The schema changes are done, I still need to migrate the historical data and test the rollback script."
+    },
+    {
+      "start": 18.0,
+      "end": 25.0,
+      "text": "Okay, Alex, please finish the database migration by Friday, including the rollback test."
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "Sure, Friday works for me."
+    },
+    {
+      "start": 27.0,
+      "end": 33.0,
+      "text": "Next, the customer portal redesign. Priya, can you give us an update?"
+    },
+    {
+      "start": 33.0,
+      "end": 38.0,
+      "text": "The new designs are ready, but the support team told us the search bar is hard to find."
+    },
+    {
+      "start": 38.0,
+      "end": 45.0,
+      "text": "We could maybe move the search bar into the header. Just an idea, we don't have to decide today."
+    },
+    {
+      "start": 45.0,
+      "end": 51.0,
+      "text": "Let's think about that. Priya, will you set up a short meeting with the support team to go over their feedback?"
+    },
+    {
+      "start": 51.0,
+      "end": 55.0,
+      "text": "Yes, I will schedule that meeting with the support team this week."
+    },
+    {
+      "start": 55.0,
+      "end": 60.0,
+      "text": "Great. Now, the mobile app release. Sam, what's the status?"
+    },
+    {
+      "start": 60.2,
+      "end": 61.76,
+      "text": "The beta build is stable."
+    },
+    {
+      "start": 61.76,
+      "end": 64.4,
+      "text": "We fixed the crash on older and those phones."
+    },
+    {
+      "start": 64.4,
+      "end": 66.4,
+      "text": "I think we're ready to ship."
+    },
+    {
+      "start": 66.4,
+      "end": 69.56,
+      "text": "Does anyone have concerns about shipping the beta?"
+    },
+    {
+      "start": 69.56,
+      "end": 71.04,
+      "text": "No concerns from me."
+    },
+    {
+      "start": 71.04,
+      "end": 73.2,
+      "text": "The test results look good."
+    },
+    {
+      "start": 73.2,
+      "end": 75.56,
+      "text": "Then we have decided to release the mobile data"
+    },
+    {
+      "start": 75.56,
+      "end": 78.24,
+      "text": "to the pilot customers on Wednesday."
+    },
+    {
+      "start": 78.24,
+      "end": 81.68,
+      "text": "I like the release notes for the beta before Wednesday."
+    },
+    {
+      "start": 81.68,
+      "end": 85.12,
+      "text": "Thanks, Sam, Jordan, the load testing environment keeps"
+    },
+    {
+      "start": 85.12,
+      "end": 86.44,
+      "text": "running out of memory."
+    },
+    {
+      "start": 86.44,
+      "end": 88.2,
+      "text": "Can you look into that?"
+    },
+    {
+      "start": 88.2,
+      "end": 95.08,
+      "text": "Yes, I'll investigate the memory problem in the load testing environment and report back by Thursday."
+    },
+    {
+      "start": 95.08,
+      "end": 100.24,
+      "text": "Perfect, next item is hiring. We have two candidates for the backend role."
+    },
+    {
+      "start": 100.24,
+      "end": 105.36,
+      "text": "I interviewed both. The first candidate was really strong on databases."
+    },
+    {
+      "start": 105.36,
+      "end": 109.64,
+      "text": "Okay, we agreed to move the first candidate to the final round."
+    },
+    {
+      "start": 109.64,
+      "end": 114.08,
+      "text": "Alex, please send your interview notes to the hiring manager today."
+    },
+    {
+      "start": 114.08,
+      "end": 118.0,
+      "text": "One more thing, the documentation for the public"
+    },
+    {
+      "start": 116.0,
+      "end": 120.0,
+      "text": "API is out of date."
+    },
+    {
+      "start": 120.0,
+      "end": 123.0,
+      "text": "Someone should really update it at some point."
+    },
+    {
+      "start": 123.0,
+      "end": 129.0,
+      "text": "Good point, we'll come back to the documentation next sprint, let's not assign it yet."
+    },
+    {
+      "start": 129.0,
+      "end": 135.0,
+      "text": "Last item, the budget review, I will prepare the budget summary for the leadership meeting on December 4."
+    },
+    {
+      "start": 135.0,
+      "end": 138.0,
+      "text": "Do you need numbers from the mobile team?"
+    },
+    {
+      "start": 138.0,
+      "end": 143.0,
+      "text": "Yes, Sam, please send me the mobile team's cloud costs by Wednesday."
+    },
+    {
+      "start": 143.0,
+      "end": 144.0,
+      "text": "No problem."
+    },
+    {
+      "start": 144.0,
+      "end": 150.46,
+      "text": "Okay, to recap, Alex finishes the migration by Friday and sends the interview notes today,"
+    },
+    {
+      "start": 150.46,
+      "end": 154.6,
+      "text": "free a schedule of the support team meeting, Sam writes the release notes and sends the"
+    },
+    {
+      "start": 154.6,
+      "end": 160.44,
+      "text": "cloud cost, Jordan investigates the memory problem, and I prepare the budget summary,"
+    },
+    {
+      "start": 160.44,
+      "end": 161.24,
+      "text": "thanks everyone."
+    }
+  ]
+}

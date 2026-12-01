@@ -1,0 +1,406 @@
+{
+  "model": "openai/whisper-base.en",
+  "audio": "m04_quarterly_planning.mp3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.48,
+      "text": "Good afternoon everyone, and welcome to the quarterly planning meeting."
+    },
+    {
+      "start": 4.48,
+      "end": 10.4,
+      "text": "We have five topics today, the customer onboarding project, infrastructure costs, the support"
+    },
+    {
+      "start": 10.4,
+      "end": 14.48,
+      "text": "backlog, the hiring plan, and the company off-site."
+    },
+    {
+      "start": 14.48,
+      "end": 19.12,
+      "text": "Let's start with onboarding, Marcus, can you summarize where things stand?"
+    },
+    {
+      "start": 19.12,
+      "end": 24.12,
+      "text": "Sure, new customers currently need about two weeks to get fully set up."
+    },
+    {
+      "start": 24.12,
+      "end": 29.0,
+      "text": "Most of that time is spent waiting for data imports and account configuration."
+    },
+    {
+      "start": 29.0,
+      "end": 32.68,
+      "text": "A goal for the quarter is to bring that down to three days."
+    },
+    {
+      "start": 32.68,
+      "end": 38.04,
+      "text": "The biggest problem is the data import tool, it fails on large spreadsheets, and customers"
+    },
+    {
+      "start": 38.04,
+      "end": 41.04,
+      "text": "have to email us their files instead."
+    },
+    {
+      "start": 41.04,
+      "end": 43.8,
+      "text": "How long would it take to fix the import tool?"
+    },
+    {
+      "start": 43.8,
+      "end": 48.08,
+      "text": "I think about three weeks, if I can focus on it full time."
+    },
+    {
+      "start": 48.08,
+      "end": 54.4,
+      "text": "Okay, Laina, please make the import tool handle large spreadsheets, and aim to finish by December"
+    },
+    {
+      "start": 54.4,
+      "end": 55.4,
+      "text": "19th."
+    },
+    {
+      "start": 55.4,
+      "end": 59.16,
+      "text": "Yes, I can commit to the 19th of December."
+    },
+    {
+      "start": 59.0,
+      "end": 64.26,
+      "text": "I will also write a step-by-step setup guide for new customers, so they don't have to"
+    },
+    {
+      "start": 64.26,
+      "end": 66.0,
+      "text": "wait for our team."
+    },
+    {
+      "start": 66.0,
+      "end": 70.12,
+      "text": "Good, Marcus, when can we see a first draft of the guide?"
+    },
+    {
+      "start": 70.12,
+      "end": 73.6,
+      "text": "I'll share the first draft by next Monday."
+    },
+    {
+      "start": 73.6,
+      "end": 80.0,
+      "text": "Maybe we could also record short video for each setup step, customers seem to like video."
+    },
+    {
+      "start": 80.0,
+      "end": 83.72,
+      "text": "That's a nice idea, but let's see how the written guide works first."
+    },
+    {
+      "start": 83.72,
+      "end": 86.44,
+      "text": "We can revisit videos in January."
+    },
+    {
+      "start": 86.44,
+      "end": 92.16,
+      "text": "So we decided that the written setup guide comes first, and videos wait until January."
+    },
+    {
+      "start": 92.16,
+      "end": 97.4,
+      "text": "Next topic, infrastructure costs, Vikram, you've been looking at the cloud bill."
+    },
+    {
+      "start": 97.4,
+      "end": 104.04,
+      "text": "Yes, our cloud costs went up 30% over the last two months, most of the increase comes"
+    },
+    {
+      "start": 104.04,
+      "end": 110.08,
+      "text": "from the analytics database, which runs on servers that are much larger than we need."
+    },
+    {
+      "start": 110.08,
+      "end": 112.44,
+      "text": "Is it safe to move it to smaller servers?"
+    },
+    {
+      "start": 112.44,
+      "end": 115.76,
+      "text": "The sales team uses those dashboards every morning."
+    },
+    {
+      "start": 115.76,
+      "end": 117.96,
+      "text": "I believe so, usage is very low."
+    },
+    {
+      "start": 116.0,
+      "end": 120.24,
+      "text": "at night and on weekends."
+    },
+    {
+      "start": 120.24,
+      "end": 125.36,
+      "text": "We could also shut down the test environments outside working hours."
+    },
+    {
+      "start": 125.36,
+      "end": 130.6,
+      "text": "Let's do both, Vikram, please resize the analytics database servers and set up the automatic"
+    },
+    {
+      "start": 130.6,
+      "end": 133.08,
+      "text": "shutdown for the test environments."
+    },
+    {
+      "start": 133.08,
+      "end": 138.36,
+      "text": "Sure, I'll do the database change this weekend, when traffic is lowest."
+    },
+    {
+      "start": 138.36,
+      "end": 142.84,
+      "text": "Zoe, can you let the sales team know about the change before the weekend?"
+    },
+    {
+      "start": 142.84,
+      "end": 146.92,
+      "text": "Yes, I will send an email to the sales team on Thursday."
+    },
+    {
+      "start": 146.92,
+      "end": 152.94,
+      "text": "Great, Vikram, please also prepare a short cost report every month, so we can track the"
+    },
+    {
+      "start": 152.94,
+      "end": 153.94,
+      "text": "savings."
+    },
+    {
+      "start": 153.94,
+      "end": 158.94,
+      "text": "Okay, I'll send the first monthly cost report on January 5."
+    },
+    {
+      "start": 158.94,
+      "end": 162.78,
+      "text": "Moving on to the support backlog, Zoe, how bad is it?"
+    },
+    {
+      "start": 162.78,
+      "end": 168.1,
+      "text": "We have about 400 open tickets, around half of them a password reset requests, which"
+    },
+    {
+      "start": 168.1,
+      "end": 170.9,
+      "text": "customers could handle themselves."
+    },
+    {
+      "start": 170.9,
+      "end": 175.7,
+      "text": "Could we add a self-service password reset page, it might cut the backlog in half."
+    },
+    {
+      "start": 176.48,
+      "end": 178.16,
+      "text": "I think that's worth doing."
+    },
+    {
+      "start": 178.16,
+      "end": 182.36,
+      "text": "We agreed to build a self-service password reset page this quarter."
+    },
+    {
+      "start": 182.36,
+      "end": 187.76,
+      "text": "Laina is busy with the import tool, so Marcus, can you own the password reset page?"
+    },
+    {
+      "start": 187.76,
+      "end": 194.2,
+      "text": "Yes, I'll take the password reset page, I can have it ready by the end of January."
+    },
+    {
+      "start": 194.2,
+      "end": 199.56,
+      "text": "In the meantime, I'll write a hill particle that explains how to request a password reset,"
+    },
+    {
+      "start": 199.56,
+      "end": 202.8,
+      "text": "so customers can find the ends of FASTA."
+    },
+    {
+      "start": 202.8,
+      "end": 206.68,
+      "text": "Thank you Zoe, please publish that health article by Friday."
+    },
+    {
+      "start": 206.68,
+      "end": 207.68,
+      "text": "We'll do."
+    },
+    {
+      "start": 207.68,
+      "end": 214.28,
+      "text": "I wonder if we should also try a chatbot for support, some companies are using them now."
+    },
+    {
+      "start": 214.28,
+      "end": 218.88,
+      "text": "Let's not go down that path yet, we have enough on our plate this quarter."
+    },
+    {
+      "start": 218.88,
+      "end": 222.84,
+      "text": "Next is the hiring plan, we have budget for two new engineers."
+    },
+    {
+      "start": 222.84,
+      "end": 228.6,
+      "text": "I would really like one more person on the data team, the import work will keep growing."
+    },
+    {
+      "start": 228.6,
+      "end": 233.08,
+      "text": "And we need someone for the front end, right now I'm the only person working on the web"
+    },
+    {
+      "start": 232.0,
+      "end": 234.12,
+      "text": "and working on the web app."
+    },
+    {
+      "start": 234.12,
+      "end": 239.64,
+      "text": "That sounds reasonable, we decided to hire one data engineer and one front end engineer."
+    },
+    {
+      "start": 239.64,
+      "end": 243.88,
+      "text": "Laina and Marcus, please each write a job description for your role and send it to me"
+    },
+    {
+      "start": 243.88,
+      "end": 246.2,
+      "text": "by December 10."
+    },
+    {
+      "start": 246.2,
+      "end": 247.28,
+      "text": "Sounds good."
+    },
+    {
+      "start": 247.28,
+      "end": 248.68,
+      "text": "No problem."
+    },
+    {
+      "start": 248.68,
+      "end": 254.24,
+      "text": "And I will talk to the recruiting agency this week and ask them to start sourcing candidates."
+    },
+    {
+      "start": 254.24,
+      "end": 259.32,
+      "text": "Last topic, the company offsite, Zoe, you volunteered to organize it?"
+    },
+    {
+      "start": 259.32,
+      "end": 265.08,
+      "text": "Yes, I'm looking at two options, a hotel in the mountains or a conference centre downtown."
+    },
+    {
+      "start": 265.08,
+      "end": 269.24,
+      "text": "The downtown option is cheaper and easier for everyone to reach."
+    },
+    {
+      "start": 269.24,
+      "end": 271.68,
+      "text": "Downtown sounds good to me."
+    },
+    {
+      "start": 271.68,
+      "end": 272.88,
+      "text": "Same here."
+    },
+    {
+      "start": 272.88,
+      "end": 278.24,
+      "text": "Then let's go downtown, we agreed that the offsite will be downtown on February 12."
+    },
+    {
+      "start": 278.24,
+      "end": 282.84,
+      "text": "Zoe, please book the conference centre and send the calendar invitation to the whole"
+    },
+    {
+      "start": 282.84,
+      "end": 283.84,
+      "text": "team."
+    },
+    {
+      "start": 283.84,
+      "end": 287.84,
+      "text": "I'll book it this week and send the invitation right after."
+    },
+    {
+      "start": 287.84,
+      "end": 291.2,
+      "text": "Could we invite the people from the partner team as well?"
+    },
+    {
+      "start": 290.0,
+      "end": 295.6,
+      "text": "Well, good question. I need to check the budget first. So let's leave that open for now."
+    },
+    {
+      "start": 296.32,
+      "end": 301.44,
+      "text": "Okay, let me summarize. Laina fixes the import tool by December 19th."
+    },
+    {
+      "start": 301.44,
+      "end": 306.24,
+      "text": "Marcus shares the setup guide draft by Monday and builds the password reset page by the end"
+    },
+    {
+      "start": 306.24,
+      "end": 312.88,
+      "text": "of January. Vikram resizes the database, sets up the shutdown, and sends the monthly cost report."
+    },
+    {
+      "start": 312.88,
+      "end": 317.92,
+      "text": "Zoe emails the sales team, publishes the health article, and books the off-site."
+    },
+    {
+      "start": 317.92,
+      "end": 323.12,
+      "text": "Laina and Marcus send job descriptions by December 10, and I will contact the Recruiting"
+    },
+    {
+      "start": 323.12,
+      "end": 324.44,
+      "text": "Agency."
+    },
+    {
+      "start": 324.44,
+      "end": 326.36,
+      "text": "Thanks everyone, great meeting."
+    }
+  ]
+}

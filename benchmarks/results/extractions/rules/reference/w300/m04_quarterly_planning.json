@@ -1,0 +1,110 @@
+{
+  "model": "rules",
+  "transcript_source": "reference",
+  "window_seconds": 300,
+  "timing": {
+    "windows": 2,
+    "extract_seconds": 0.0,
+    "model_load_seconds": 0.0
+  },
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Summarize where things stand\", \"owner\": \"Marcus\", \"due_date_text\": null, \"source_start_seconds\": 14.29, \"source_end_seconds\": 18.63}, {\"description\": \"Make the import tool handle large spreadsheets, and aim to finish\", \"owner\": \"Lena\", \"due_date_text\": \"December 19\", \"source_start_seconds\": 48.23, \"source_end_seconds\": 55.01}, {\"description\": \"Resize the analytics database servers and set up the automatic shutdown for the test environments\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 125.13, \"source_end_seconds\": 132.7}, {\"description\": \"Let the sales team know about the change before the weekend\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 138.55, \"source_end_seconds\": 142.5}, {\"description\": \"Also prepare a short cost report every month, so we can track the savings\", \"owner\": \"Vikram\", \"due_date_text\": null, \"source_start_seconds\": 147.08, \"source_end_seconds\": 153.26}, {\"description\": \"Book the conference center and send the calendar invitation to the whole team\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 278.54, \"source_end_seconds\": 283.42}], \"decisions\": [{\"description\": \"Build a self service password reset page this quarter\", \"source_start_seconds\": 176.52, \"source_end_seconds\": 181.69}, {\"description\": \"Hire one data engineer and one front end engineer\", \"source_start_seconds\": 234.03, \"source_end_seconds\": 239.02}, {\"description\": \"The offsite will be downtown on February 12\", \"source_start_seconds\": 272.76, \"source_end_seconds\": 277.94}]}",
+    "{\"actions\": [], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Summarize where things stand",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 14.29,
+      "source_end_seconds": 18.63,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Make the import tool handle large spreadsheets, and aim to finish",
+      "owner": "Lena",
+      "due_date": "2026-12-19",
+      "due_date_text": "December 19",
+      "source_start_seconds": 48.23,
+      "source_end_seconds": 55.01,
+      "flags": []
+    },
+    {
+      "description": "Resize the analytics database servers and set up the automatic shutdown for the test environments",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 125.13,
+      "source_end_seconds": 132.7,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Let the sales team know about the change",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": "the weekend",
+      "source_start_seconds": 138.55,
+      "source_end_seconds": 142.5,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Also prepare a short cost report every month, so we can track the savings",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 147.08,
+      "source_end_seconds": 153.26,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Book the conference center and send the calendar invitation to the whole team",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 278.54,
+      "source_end_seconds": 283.42,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Build a self service password reset page this quarter",
+      "source_start_seconds": 176.52,
+      "source_end_seconds": 181.69
+    },
+    {
+      "description": "Hire one data engineer and one front end engineer",
+      "source_start_seconds": 234.03,
+      "source_end_seconds": 239.02
+    },
+    {
+      "description": "The offsite will be downtown on February 12",
+      "source_start_seconds": 272.76,
+      "source_end_seconds": 277.94
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 6,
+    "actions_expected": 12,
+    "actions_matched": 5,
+    "action_precision": 0.8333333333333334,
+    "action_recall": 0.4166666666666667,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.4,
+    "decisions_predicted": 3,
+    "decision_precision": 1.0,
+    "decision_recall": 0.75
+  }
+}

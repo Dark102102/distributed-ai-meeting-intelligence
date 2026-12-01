@@ -1,0 +1,53 @@
+{
+  "model": "rules",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 300,
+  "timing": {
+    "windows": "1",
+    "extract_seconds": "0.0",
+    "model_load_seconds": "0.0"
+  },
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Send your interview notes to the hiring manager today\", \"owner\": \"Alex\", \"due_date_text\": null, \"source_start_seconds\": 109.36, \"source_end_seconds\": 113.56}, {\"description\": \"Really update it at some point\", \"owner\": \"Someone\", \"due_date_text\": null, \"source_start_seconds\": 119.4, \"source_end_seconds\": 122.4}], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Send your interview notes to the hiring manager today",
+      "owner": "Alex",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 109.36,
+      "source_end_seconds": 113.56,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Really update it at some point",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 119.4,
+      "source_end_seconds": 122.4,
+      "flags": [
+        "missing_due_date",
+        "missing_owner",
+        "owner_unclear"
+      ]
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 2,
+    "actions_expected": 7,
+    "actions_matched": 1,
+    "action_precision": 0.5,
+    "action_recall": 0.14285714285714285,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.0,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

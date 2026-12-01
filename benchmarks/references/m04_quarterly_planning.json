@@ -1,0 +1,419 @@
+{
+  "id": "m04_quarterly_planning",
+  "title": "Quarterly planning (5 speakers, ~7 minutes, 12 tasks, joint assignment, recap) - demo meeting",
+  "meeting_date": "2026-12-01",
+  "duration_seconds": 327.04,
+  "lines": [
+    {
+      "speaker": "Dana",
+      "start": 0.5,
+      "end": 13.69,
+      "text": "Good afternoon everyone, and welcome to the quarterly planning meeting. We have five topics today: the customer onboarding project, infrastructure costs, the support backlog, the hiring plan, and the company offsite."
+    },
+    {
+      "speaker": "Dana",
+      "start": 14.29,
+      "end": 18.63,
+      "text": "Let's start with onboarding. Marcus, can you summarize where things stand?"
+    },
+    {
+      "speaker": "Marcus",
+      "start": 19.23,
+      "end": 28.26,
+      "text": "Sure. New customers currently need about two weeks to get fully set up. Most of that time is spent waiting for data imports and account configuration."
+    },
+    {
+      "speaker": "Marcus",
+      "start": 28.86,
+      "end": 32.03,
+      "text": "Our goal for the quarter is to bring that down to three days."
+    },
+    {
+      "speaker": "Lena",
+      "start": 32.63,
+      "end": 40.32,
+      "text": "The biggest problem is the data import tool. It fails on large spreadsheets, and customers have to email us their files instead."
+    },
+    {
+      "speaker": "Dana",
+      "start": 40.92,
+      "end": 43.19,
+      "text": "How long would it take to fix the import tool?"
+    },
+    {
+      "speaker": "Lena",
+      "start": 43.79,
+      "end": 47.63,
+      "text": "I think about three weeks, if I can focus on it full time."
+    },
+    {
+      "speaker": "Dana",
+      "start": 48.23,
+      "end": 55.01,
+      "text": "Okay. Lena, please make the import tool handle large spreadsheets, and aim to finish by December 19."
+    },
+    {
+      "speaker": "Lena",
+      "start": 55.61,
+      "end": 58.6,
+      "text": "Yes, I can commit to December 19."
+    },
+    {
+      "speaker": "Marcus",
+      "start": 59.2,
+      "end": 65.5,
+      "text": "I will also write a step by step setup guide for new customers, so they don't have to wait for our team."
+    },
+    {
+      "speaker": "Dana",
+      "start": 66.1,
+      "end": 69.52,
+      "text": "Good. Marcus, when can we see a first draft of the guide?"
+    },
+    {
+      "speaker": "Marcus",
+      "start": 70.12,
+      "end": 72.65,
+      "text": "I'll share the first draft by next Monday."
+    },
+    {
+      "speaker": "Vikram",
+      "start": 73.25,
+      "end": 79.2,
+      "text": "Maybe we could also record short videos for each setup step. Customers seem to like videos."
+    },
+    {
+      "speaker": "Dana",
+      "start": 79.8,
+      "end": 85.69,
+      "text": "That's a nice idea, but let's see how the written guide works first. We can revisit videos in January."
+    },
+    {
+      "speaker": "Dana",
+      "start": 86.29,
+      "end": 91.28,
+      "text": "So we decided that the written setup guide comes first, and videos wait until January."
+    },
+    {
+      "speaker": "Dana",
+      "start": 91.88,
+      "end": 96.93,
+      "text": "Next topic, infrastructure costs. Vikram, you've been looking at the cloud bill."
+    },
+    {
+      "speaker": "Vikram",
+      "start": 97.53,
+      "end": 109.38,
+      "text": "Yes. Our cloud costs went up thirty percent over the last two months. Most of the increase comes from the analytics database, which runs on servers that are much larger than we need."
+    },
+    {
+      "speaker": "Zoe",
+      "start": 109.98,
+      "end": 115.18,
+      "text": "Is it safe to move it to smaller servers? The sales team uses those dashboards every morning."
+    },
+    {
+      "speaker": "Vikram",
+      "start": 115.78,
+      "end": 124.53,
+      "text": "I believe so. Usage is very low at night and on weekends. We could also shut down the test environments outside working hours."
+    },
+    {
+      "speaker": "Dana",
+      "start": 125.13,
+      "end": 132.7,
+      "text": "Let's do both. Vikram, please resize the analytics database servers and set up the automatic shutdown for the test environments."
+    },
+    {
+      "speaker": "Vikram",
+      "start": 133.3,
+      "end": 137.95,
+      "text": "Sure. I'll do the database change this weekend, when traffic is lowest."
+    },
+    {
+      "speaker": "Dana",
+      "start": 138.55,
+      "end": 142.5,
+      "text": "Zoe, can you let the sales team know about the change before the weekend?"
+    },
+    {
+      "speaker": "Zoe",
+      "start": 143.1,
+      "end": 146.48,
+      "text": "Yes, I will send an email to the sales team on Thursday."
+    },
+    {
+      "speaker": "Dana",
+      "start": 147.08,
+      "end": 153.26,
+      "text": "Great. Vikram, please also prepare a short cost report every month, so we can track the savings."
+    },
+    {
+      "speaker": "Vikram",
+      "start": 153.86,
+      "end": 158.12,
+      "text": "Okay. I'll send the first monthly cost report on January 5."
+    },
+    {
+      "speaker": "Dana",
+      "start": 158.72,
+      "end": 162.12,
+      "text": "Moving on to the support backlog. Zoe, how bad is it?"
+    },
+    {
+      "speaker": "Zoe",
+      "start": 162.72,
+      "end": 170.12,
+      "text": "We have about four hundred open tickets. Around half of them are password reset requests, which customers could handle themselves."
+    },
+    {
+      "speaker": "Marcus",
+      "start": 170.72,
+      "end": 175.92,
+      "text": "Should we add a self service password reset page? It might cut the backlog in half."
+    },
+    {
+      "speaker": "Dana",
+      "start": 176.52,
+      "end": 181.69,
+      "text": "I think that's worth doing. We agreed to build a self service password reset page this quarter."
+    },
+    {
+      "speaker": "Dana",
+      "start": 182.29,
+      "end": 187.45,
+      "text": "Lena is busy with the import tool, so Marcus, can you own the password reset page?"
+    },
+    {
+      "speaker": "Marcus",
+      "start": 188.05,
+      "end": 193.52,
+      "text": "Yes, I'll take the password reset page. I can have it ready by the end of January."
+    },
+    {
+      "speaker": "Zoe",
+      "start": 194.12,
+      "end": 201.98,
+      "text": "In the meantime, I'll write a help article that explains how to request a password reset, so customers can find the answer faster."
+    },
+    {
+      "speaker": "Dana",
+      "start": 202.58,
+      "end": 206.03,
+      "text": "Thank you Zoe. Please publish that help article by Friday."
+    },
+    {
+      "speaker": "Zoe",
+      "start": 206.63,
+      "end": 207.12,
+      "text": "Will do."
+    },
+    {
+      "speaker": "Vikram",
+      "start": 207.72,
+      "end": 213.48,
+      "text": "I wonder if we should also try a chat bot for support. Some companies are using them now."
+    },
+    {
+      "speaker": "Dana",
+      "start": 214.08,
+      "end": 218.02,
+      "text": "Let's not go down that path yet. We have enough on our plate this quarter."
+    },
+    {
+      "speaker": "Dana",
+      "start": 218.62,
+      "end": 222.29,
+      "text": "Next is the hiring plan. We have budget for two new engineers."
+    },
+    {
+      "speaker": "Lena",
+      "start": 222.89,
+      "end": 227.88,
+      "text": "I would really like one more person on the data team. The import work will keep growing."
+    },
+    {
+      "speaker": "Marcus",
+      "start": 228.48,
+      "end": 233.43,
+      "text": "And we need someone for the front end. Right now I'm the only person working on the web app."
+    },
+    {
+      "speaker": "Dana",
+      "start": 234.03,
+      "end": 239.02,
+      "text": "That sounds reasonable. We decided to hire one data engineer and one front end engineer."
+    },
+    {
+      "speaker": "Dana",
+      "start": 239.62,
+      "end": 245.23,
+      "text": "Lena and Marcus, please each write a job description for your role and send it to me by December 10."
+    },
+    {
+      "speaker": "Lena",
+      "start": 245.83,
+      "end": 246.62,
+      "text": "Sounds good."
+    },
+    {
+      "speaker": "Marcus",
+      "start": 247.22,
+      "end": 248.0,
+      "text": "No problem."
+    },
+    {
+      "speaker": "Dana",
+      "start": 248.6,
+      "end": 253.4,
+      "text": "And I will talk to the recruiting agency this week and ask them to start sourcing candidates."
+    },
+    {
+      "speaker": "Dana",
+      "start": 254.0,
+      "end": 258.78,
+      "text": "Last topic, the company offsite. Zoe, you volunteered to organize it?"
+    },
+    {
+      "speaker": "Zoe",
+      "start": 259.38,
+      "end": 268.41,
+      "text": "Yes. I'm looking at two options, a hotel in the mountains or a conference center downtown. The downtown option is cheaper and easier for everyone to reach."
+    },
+    {
+      "speaker": "Vikram",
+      "start": 269.01,
+      "end": 270.8,
+      "text": "Downtown sounds good to me."
+    },
+    {
+      "speaker": "Lena",
+      "start": 271.4,
+      "end": 272.16,
+      "text": "Same here."
+    },
+    {
+      "speaker": "Dana",
+      "start": 272.76,
+      "end": 277.94,
+      "text": "Then let's go downtown. We agreed that the offsite will be downtown on February 12."
+    },
+    {
+      "speaker": "Dana",
+      "start": 278.54,
+      "end": 283.42,
+      "text": "Zoe, please book the conference center and send the calendar invitation to the whole team."
+    },
+    {
+      "speaker": "Zoe",
+      "start": 284.02,
+      "end": 287.06,
+      "text": "I'll book it this week and send the invitation right after."
+    },
+    {
+      "speaker": "Marcus",
+      "start": 287.66,
+      "end": 290.5,
+      "text": "Should we invite the people from the partner team as well?"
+    },
+    {
+      "speaker": "Dana",
+      "start": 291.1,
+      "end": 295.79,
+      "text": "Good question. I need to check the budget first, so let's leave that open for now."
+    },
+    {
+      "speaker": "Dana",
+      "start": 296.39,
+      "end": 323.86,
+      "text": "Okay, let me summarize. Lena fixes the import tool by December 19. Marcus shares the setup guide draft by Monday and builds the password reset page by the end of January. Vikram resizes the database, sets up the shutdown, and sends the monthly cost report. Zoe emails the sales team, publishes the help article, and books the offsite. Lena and Marcus send job descriptions by December 10. And I will contact the recruiting agency."
+    },
+    {
+      "speaker": "Dana",
+      "start": 324.46,
+      "end": 326.44,
+      "text": "Thanks everyone. Great meeting."
+    }
+  ],
+  "reference_text": "Good afternoon everyone, and welcome to the quarterly planning meeting. We have five topics today: the customer onboarding project, infrastructure costs, the support backlog, the hiring plan, and the company offsite. Let's start with onboarding. Marcus, can you summarize where things stand? Sure. New customers currently need about two weeks to get fully set up. Most of that time is spent waiting for data imports and account configuration. Our goal for the quarter is to bring that down to three days. The biggest problem is the data import tool. It fails on large spreadsheets, and customers have to email us their files instead. How long would it take to fix the import tool? I think about three weeks, if I can focus on it full time. Okay. Lena, please make the import tool handle large spreadsheets, and aim to finish by December 19. Yes, I can commit to December 19. I will also write a step by step setup guide for new customers, so they don't have to wait for our team. Good. Marcus, when can we see a first draft of the guide? I'll share the first draft by next Monday. Maybe we could also record short videos for each setup step. Customers seem to like videos. That's a nice idea, but let's see how the written guide works first. We can revisit videos in January. So we decided that the written setup guide comes first, and videos wait until January. Next topic, infrastructure costs. Vikram, you've been looking at the cloud bill. Yes. Our cloud costs went up thirty percent over the last two months. Most of the increase comes from the analytics database, which runs on servers that are much larger than we need. Is it safe to move it to smaller servers? The sales team uses those dashboards every morning. I believe so. Usage is very low at night and on weekends. We could also shut down the test environments outside working hours. Let's do both. Vikram, please resize the analytics database servers and set up the automatic shutdown for the test environments. Sure. I'll do the database change this weekend, when traffic is lowest. Zoe, can you let the sales team know about the change before the weekend? Yes, I will send an email to the sales team on Thursday. Great. Vikram, please also prepare a short cost report every month, so we can track the savings. Okay. I'll send the first monthly cost report on January 5. Moving on to the support backlog. Zoe, how bad is it? We have about four hundred open tickets. Around half of them are password reset requests, which customers could handle themselves. Should we add a self service password reset page? It might cut the backlog in half. I think that's worth doing. We agreed to build a self service password reset page this quarter. Lena is busy with the import tool, so Marcus, can you own the password reset page? Yes, I'll take the password reset page. I can have it ready by the end of January. In the meantime, I'll write a help article that explains how to request a password reset, so customers can find the answer faster. Thank you Zoe. Please publish that help article by Friday. Will do. I wonder if we should also try a chat bot for support. Some companies are using them now. Let's not go down that path yet. We have enough on our plate this quarter. Next is the hiring plan. We have budget for two new engineers. I would really like one more person on the data team. The import work will keep growing. And we need someone for the front end. Right now I'm the only person working on the web app. That sounds reasonable. We decided to hire one data engineer and one front end engineer. Lena and Marcus, please each write a job description for your role and send it to me by December 10. Sounds good. No problem. And I will talk to the recruiting agency this week and ask them to start sourcing candidates. Last topic, the company offsite. Zoe, you volunteered to organize it? Yes. I'm looking at two options, a hotel in the mountains or a conference center downtown. The downtown option is cheaper and easier for everyone to reach. Downtown sounds good to me. Same here. Then let's go downtown. We agreed that the offsite will be downtown on February 12. Zoe, please book the conference center and send the calendar invitation to the whole team. I'll book it this week and send the invitation right after. Should we invite the people from the partner team as well? Good question. I need to check the budget first, so let's leave that open for now. Okay, let me summarize. Lena fixes the import tool by December 19. Marcus shares the setup guide draft by Monday and builds the password reset page by the end of January. Vikram resizes the database, sets up the shutdown, and sends the monthly cost report. Zoe emails the sales team, publishes the help article, and books the offsite. Lena and Marcus send job descriptions by December 10. And I will contact the recruiting agency. Thanks everyone. Great meeting.",
+  "expected": {
+    "actions": [
+      {
+        "description": "Make the import tool handle large spreadsheets",
+        "owner": "Lena",
+        "due_date_text": "December 19"
+      },
+      {
+        "description": "Write a step by step setup guide for new customers and share the first draft",
+        "owner": "Marcus",
+        "due_date_text": "next Monday"
+      },
+      {
+        "description": "Resize the analytics database servers",
+        "owner": "Vikram",
+        "due_date_text": "this weekend"
+      },
+      {
+        "description": "Set up the automatic shutdown for the test environments",
+        "owner": "Vikram",
+        "due_date_text": null
+      },
+      {
+        "description": "Send an email to the sales team about the database change",
+        "owner": "Zoe",
+        "due_date_text": "Thursday"
+      },
+      {
+        "description": "Prepare and send a monthly cost report",
+        "owner": "Vikram",
+        "due_date_text": "January 5"
+      },
+      {
+        "description": "Build the self service password reset page",
+        "owner": "Marcus",
+        "due_date_text": "the end of January"
+      },
+      {
+        "description": "Write and publish a help article on how to request a password reset",
+        "owner": "Zoe",
+        "due_date_text": "Friday"
+      },
+      {
+        "description": "Write a job description for the data engineer role",
+        "owner": "Lena",
+        "due_date_text": "December 10"
+      },
+      {
+        "description": "Write a job description for the front end engineer role",
+        "owner": "Marcus",
+        "due_date_text": "December 10"
+      },
+      {
+        "description": "Talk to the recruiting agency about sourcing candidates",
+        "owner": "Dana",
+        "due_date_text": "this week"
+      },
+      {
+        "description": "Book the conference center and send the calendar invitation",
+        "owner": "Zoe",
+        "due_date_text": "this week"
+      }
+    ],
+    "not_actions": [
+      "Record short videos for each setup step",
+      "Try a chat bot for support",
+      "Invite the partner team to the offsite"
+    ],
+    "decisions": [
+      "The written setup guide comes first and videos wait until January",
+      "Build a self service password reset page this quarter",
+      "Hire one data engineer and one front end engineer",
+      "Hold the offsite downtown on February 12"
+    ],
+    "optional_decisions": [
+      "Resize the analytics database and shut down test environments outside working hours",
+      "Do not pursue a support chat bot this quarter",
+      "Leave the partner team invitation open"
+    ]
+  }
+}

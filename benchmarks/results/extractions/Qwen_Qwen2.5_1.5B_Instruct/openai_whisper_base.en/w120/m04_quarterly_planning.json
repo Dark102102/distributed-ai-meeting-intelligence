@@ -1,0 +1,199 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 120,
+  "timing": {
+    "windows": "3",
+    "extract_seconds": "134.2",
+    "model_load_seconds": "13.0"
+  },
+  "raw_outputs": [
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Summarize the current status of customer onboarding\",\n      \"owner\": \"Marcus\",\n      \"due_date_text\": \"next week\",\n      \"source_start_seconds\": 10.4\n    },\n    {\n      \"description\": \"Create a step-by-step setup guide for new customers\",\n      \"owner\": \"Laina\",\n      \"due_date_text\": \"next Monday\",\n      \"source_start_seconds\": 64.3\n    },\n    {\n      \"description\": \"Write a step-by-step setup guide for new customers\",\n      \"owner\": \"Marcus\",\n      \"due_date_text\": \"next Monday\",\n      \"source_start_seconds\": 66.0\n    },\n    {\n      \"description\": \"Record short video for each setup step\",\n      \"owner\": \"Vikram\",\n      \"due_date_text\": \"January\",\n      \"source_start_seconds\": 83.7\n    }\n  ],\n  \"decisions\": [\n    {\n      \"description\": \"Decide on the priority of the written setup guide vs. videos\",\n      \"owner\": \"Marcus\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 86.4\n    }\n  ]\n}",
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Resize the analytics database servers\",\n      \"owner\": \"Vikram\",\n      \"due_date_text\": \"this weekend\",\n      \"source_start_seconds\": 125.4\n    },\n    {\n      \"description\": \"Prepare a short cost report every month\",\n      \"owner\": \"Vikram\",\n      \"due_date_text\": \"January 5\",\n      \"source_start_seconds\": 152.9\n    },\n    {\n      \"description\": \"Build a self-service password reset page\",\n      \"owner\": \"Zoe\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 168.1\n    },\n    {\n      \"description\": \"Write a hill particle explaining how to request a password reset\",\n      \"owner\": \"Marcus\",\n      \"due_date_text\": \"end of January\",\n      \"source_start_seconds\": 199.6\n    }\n  ],\n  \"decisions\": [\n    {\n      \"description\": \"Agree to build a self-service password reset page\",\n      \"source_start_seconds\": 176.5\n    },\n    {\n      \"description\": \"Hire one data engineer and one front end engineer\",\n      \"owner\": \"Laina and Marcus\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 228.6\n    }\n  ]\n}",
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Fix the import tool\",\n      \"owner\": \"Laina\",\n      \"due_date_text\": \"December 19th\",\n      \"source_start_seconds\": 243.9\n    },\n    {\n      \"description\": \"Share the setup guide draft\",\n      \"owner\": \"Marcus\",\n      \"due_date_text\": \"Monday\",\n      \"source_start_seconds\": 301.4\n    },\n    {\n      \"description\": \"Build the password reset page\",\n      \"owner\": \"Marcus\",\n      \"due_date_text\": \"end of January\",\n      \"source_start_seconds\": 306.2\n    },\n    {\n      \"description\": \"Resize the database\",\n      \"owner\": \"Vikram\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 312.9\n    },\n    {\n      \"description\": \"Set up the shutdown\",\n      \"owner\": \"Vikram\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 312.9\n    },\n    {\n      \"description\": \"Email the sales team\",\n      \"owner\": \"Zoe\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 317.9\n    },\n    {\n      \"description\": \"Publish the health article\",\n      \"owner\": \"Zoe\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 317.9\n    },\n    {\n      \"description\": \"Book the off-site\",\n      \"owner\": \"Zoe\",\n      \"due_date_text\": \"February 12\",\n      \"source_start_seconds\": 271.7\n    }\n  ],\n  \"decisions\": []\n}"
+  ],
+  "actions": [
+    {
+      "description": "Summarize the current status of customer onboarding",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 10.4,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_not_in_transcript",
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Create a step-by-step setup guide for new customers",
+      "owner": "Laina",
+      "due_date": null,
+      "due_date_text": "next Monday",
+      "source_start_seconds": 64.3,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Write a step-by-step setup guide for new customers",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": "next Monday",
+      "source_start_seconds": 66.0,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Record short video for each setup step",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": "January",
+      "source_start_seconds": 83.7,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Resize the analytics database servers",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": "this weekend",
+      "source_start_seconds": 125.4,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved",
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Prepare a short cost report every month",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": "January 5",
+      "source_start_seconds": 152.9,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Write a hill particle explaining how to request a password reset",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": "end of January",
+      "source_start_seconds": 199.6,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Fix the import tool",
+      "owner": "Laina",
+      "due_date": "2026-12-19",
+      "due_date_text": "December 19th",
+      "source_start_seconds": 243.9,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Book the off-site",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": "February 12",
+      "source_start_seconds": 271.7,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Share the setup guide draft",
+      "owner": "Marcus",
+      "due_date": "2026-12-07",
+      "due_date_text": "Monday",
+      "source_start_seconds": 301.4,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Build the password reset page",
+      "owner": "Marcus",
+      "due_date": null,
+      "due_date_text": "end of January",
+      "source_start_seconds": 306.2,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Set up the shutdown",
+      "owner": "Vikram",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 312.9,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Email the sales team",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 317.9,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Publish the health article",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 317.9,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Decide on the priority of the written setup guide vs. videos",
+      "source_start_seconds": 86.4,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Agree to build a self-service password reset page",
+      "source_start_seconds": 176.5,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Hire one data engineer and one front end engineer",
+      "source_start_seconds": 228.6,
+      "source_end_seconds": null
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 14,
+    "actions_expected": 12,
+    "actions_matched": 8,
+    "action_precision": 0.5714285714285714,
+    "action_recall": 0.6666666666666666,
+    "suggestions_wrongly_extracted": 1,
+    "owner_accuracy": 0.875,
+    "due_text_accuracy": 0.75,
+    "decisions_predicted": 3,
+    "decision_precision": 1.0,
+    "decision_recall": 0.75
+  }
+}

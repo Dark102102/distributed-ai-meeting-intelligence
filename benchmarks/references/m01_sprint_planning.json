@@ -1,0 +1,239 @@
+{
+  "id": "m01_sprint_planning",
+  "title": "Sprint planning (5 speakers, recap repeats every task, one deferred item)",
+  "meeting_date": "2026-11-23",
+  "duration_seconds": 162.02,
+  "lines": [
+    {
+      "speaker": "Maya",
+      "start": 0.5,
+      "end": 6.75,
+      "text": "Good morning everyone. Let's get started with sprint planning. We have a lot to cover, so let's keep it moving."
+    },
+    {
+      "speaker": "Maya",
+      "start": 7.35,
+      "end": 11.54,
+      "text": "First item is the database migration. Alex, where are we on that?"
+    },
+    {
+      "speaker": "Alex",
+      "start": 12.14,
+      "end": 17.98,
+      "text": "The schema changes are done. I still need to migrate the historical data and test the rollback script."
+    },
+    {
+      "speaker": "Maya",
+      "start": 18.58,
+      "end": 24.52,
+      "text": "Okay. Alex, please finish the database migration by Friday, including the rollback test."
+    },
+    {
+      "speaker": "Alex",
+      "start": 25.12,
+      "end": 27.23,
+      "text": "Sure, Friday works for me."
+    },
+    {
+      "speaker": "Maya",
+      "start": 27.83,
+      "end": 32.42,
+      "text": "Next, the customer portal redesign. Priya, can you give us an update?"
+    },
+    {
+      "speaker": "Priya",
+      "start": 33.02,
+      "end": 38.05,
+      "text": "The new designs are ready, but the support team told us the search bar is hard to find."
+    },
+    {
+      "speaker": "Jordan",
+      "start": 38.65,
+      "end": 44.56,
+      "text": "We could maybe move the search bar into the header. Just an idea, we don't have to decide today."
+    },
+    {
+      "speaker": "Maya",
+      "start": 45.16,
+      "end": 50.97,
+      "text": "Let's think about that. Priya, will you set up a short meeting with the support team to go over their feedback?"
+    },
+    {
+      "speaker": "Priya",
+      "start": 51.57,
+      "end": 54.65,
+      "text": "Yes, I will schedule that meeting with the support team this week."
+    },
+    {
+      "speaker": "Maya",
+      "start": 55.25,
+      "end": 59.58,
+      "text": "Great. Now, the mobile app release. Sam, what's the status?"
+    },
+    {
+      "speaker": "Sam",
+      "start": 60.18,
+      "end": 65.81,
+      "text": "The beta build is stable. We fixed the crash on older Android phones. I think we're ready to ship."
+    },
+    {
+      "speaker": "Maya",
+      "start": 66.41,
+      "end": 68.9,
+      "text": "Does anyone have concerns about shipping the beta?"
+    },
+    {
+      "speaker": "Jordan",
+      "start": 69.5,
+      "end": 72.59,
+      "text": "No concerns from me. The test results look good."
+    },
+    {
+      "speaker": "Maya",
+      "start": 73.19,
+      "end": 77.6,
+      "text": "Then we have decided to release the mobile beta to the pilot customers on Wednesday."
+    },
+    {
+      "speaker": "Sam",
+      "start": 78.2,
+      "end": 81.02,
+      "text": "I'll write the release notes for the beta before Wednesday."
+    },
+    {
+      "speaker": "Maya",
+      "start": 81.62,
+      "end": 87.61,
+      "text": "Thanks Sam. Jordan, the load testing environment keeps running out of memory. Can you look into that?"
+    },
+    {
+      "speaker": "Jordan",
+      "start": 88.21,
+      "end": 94.49,
+      "text": "Yes, I'll investigate the memory problem in the load testing environment and report back by Thursday."
+    },
+    {
+      "speaker": "Maya",
+      "start": 95.09,
+      "end": 99.67,
+      "text": "Perfect. Next item is hiring. We have two candidates for the backend role."
+    },
+    {
+      "speaker": "Alex",
+      "start": 100.27,
+      "end": 104.78,
+      "text": "I interviewed both. The first candidate was really strong on databases."
+    },
+    {
+      "speaker": "Maya",
+      "start": 105.38,
+      "end": 109.08,
+      "text": "Okay. We agreed to move the first candidate to the final round."
+    },
+    {
+      "speaker": "Maya",
+      "start": 109.68,
+      "end": 113.51,
+      "text": "Alex, please send your interview notes to the hiring manager today."
+    },
+    {
+      "speaker": "Alex",
+      "start": 114.11,
+      "end": 114.76,
+      "text": "Will do."
+    },
+    {
+      "speaker": "Priya",
+      "start": 115.36,
+      "end": 122.3,
+      "text": "One more thing. The documentation for the public API is out of date. Someone should really update it at some point."
+    },
+    {
+      "speaker": "Maya",
+      "start": 122.9,
+      "end": 128.06,
+      "text": "Good point. We'll come back to the documentation next sprint. Let's not assign it yet."
+    },
+    {
+      "speaker": "Maya",
+      "start": 128.66,
+      "end": 134.72,
+      "text": "Last item, the budget review. I will prepare the budget summary for the leadership meeting on December 4."
+    },
+    {
+      "speaker": "Sam",
+      "start": 135.32,
+      "end": 137.51,
+      "text": "Do you need numbers from the mobile team?"
+    },
+    {
+      "speaker": "Maya",
+      "start": 138.11,
+      "end": 142.47,
+      "text": "Yes. Sam, please send me the mobile team's cloud costs by Wednesday."
+    },
+    {
+      "speaker": "Sam",
+      "start": 143.07,
+      "end": 143.84,
+      "text": "No problem."
+    },
+    {
+      "speaker": "Maya",
+      "start": 144.44,
+      "end": 161.42,
+      "text": "Okay, to recap. Alex finishes the migration by Friday and sends the interview notes today. Priya schedules the support team meeting. Sam writes the release notes and sends the cloud costs. Jordan investigates the memory problem. And I prepare the budget summary. Thanks everyone."
+    }
+  ],
+  "reference_text": "Good morning everyone. Let's get started with sprint planning. We have a lot to cover, so let's keep it moving. First item is the database migration. Alex, where are we on that? The schema changes are done. I still need to migrate the historical data and test the rollback script. Okay. Alex, please finish the database migration by Friday, including the rollback test. Sure, Friday works for me. Next, the customer portal redesign. Priya, can you give us an update? The new designs are ready, but the support team told us the search bar is hard to find. We could maybe move the search bar into the header. Just an idea, we don't have to decide today. Let's think about that. Priya, will you set up a short meeting with the support team to go over their feedback? Yes, I will schedule that meeting with the support team this week. Great. Now, the mobile app release. Sam, what's the status? The beta build is stable. We fixed the crash on older Android phones. I think we're ready to ship. Does anyone have concerns about shipping the beta? No concerns from me. The test results look good. Then we have decided to release the mobile beta to the pilot customers on Wednesday. I'll write the release notes for the beta before Wednesday. Thanks Sam. Jordan, the load testing environment keeps running out of memory. Can you look into that? Yes, I'll investigate the memory problem in the load testing environment and report back by Thursday. Perfect. Next item is hiring. We have two candidates for the backend role. I interviewed both. The first candidate was really strong on databases. Okay. We agreed to move the first candidate to the final round. Alex, please send your interview notes to the hiring manager today. Will do. One more thing. The documentation for the public API is out of date. Someone should really update it at some point. Good point. We'll come back to the documentation next sprint. Let's not assign it yet. Last item, the budget review. I will prepare the budget summary for the leadership meeting on December 4. Do you need numbers from the mobile team? Yes. Sam, please send me the mobile team's cloud costs by Wednesday. No problem. Okay, to recap. Alex finishes the migration by Friday and sends the interview notes today. Priya schedules the support team meeting. Sam writes the release notes and sends the cloud costs. Jordan investigates the memory problem. And I prepare the budget summary. Thanks everyone.",
+  "expected": {
+    "actions": [
+      {
+        "description": "Finish the database migration including the rollback test",
+        "owner": "Alex",
+        "due_date_text": "Friday"
+      },
+      {
+        "description": "Schedule a meeting with the support team to go over their feedback",
+        "owner": "Priya",
+        "due_date_text": "this week"
+      },
+      {
+        "description": "Write the release notes for the beta",
+        "owner": "Sam",
+        "due_date_text": "Wednesday"
+      },
+      {
+        "description": "Investigate the memory problem in the load testing environment and report back",
+        "owner": "Jordan",
+        "due_date_text": "Thursday"
+      },
+      {
+        "description": "Send the interview notes to the hiring manager",
+        "owner": "Alex",
+        "due_date_text": "today"
+      },
+      {
+        "description": "Prepare the budget summary for the leadership meeting",
+        "owner": "Maya",
+        "due_date_text": "December 4"
+      },
+      {
+        "description": "Send the mobile team's cloud costs",
+        "owner": "Sam",
+        "due_date_text": "Wednesday"
+      }
+    ],
+    "not_actions": [
+      "Move the search bar into the header",
+      "Update the public API documentation"
+    ],
+    "decisions": [
+      "Release the mobile beta to the pilot customers on Wednesday",
+      "Move the first candidate to the final round"
+    ],
+    "optional_decisions": [
+      "Revisit the API documentation next sprint"
+    ]
+  }
+}

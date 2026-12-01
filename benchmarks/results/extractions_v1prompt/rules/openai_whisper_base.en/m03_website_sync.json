@@ -1,0 +1,34 @@
+{
+  "model": "rules",
+  "transcript_source": "openai/whisper-base.en",
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Finish the final copy for the product pages\", \"owner\": \"Elena\", \"due_date_text\": \"next Tuesday\", \"source_start_seconds\": 11.56, \"source_end_seconds\": 16.76}], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Finish the final copy for the product pages",
+      "owner": "Elena",
+      "due_date": null,
+      "due_date_text": "next Tuesday",
+      "source_start_seconds": 11.56,
+      "source_end_seconds": 16.76,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 1,
+    "actions_expected": 5,
+    "actions_matched": 1,
+    "action_precision": 1.0,
+    "action_recall": 0.2,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 1.0,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

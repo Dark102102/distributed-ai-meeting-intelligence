@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local config and secrets
+.env
+*.json.key
+gcp-key*.json
+service-account*.json
+
+# Local data (uploads, chunks, transcripts, exports, benchmark scratch)
+data/
+benchmarks/raw/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

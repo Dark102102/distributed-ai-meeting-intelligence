@@ -1,0 +1,84 @@
+{
+  "model": "rules",
+  "transcript_source": "reference",
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Finish the database migration by Friday, including the rollback test\", \"owner\": \"Alex\", \"due_date_text\": null, \"source_start_seconds\": 18.58, \"source_end_seconds\": 24.52}, {\"description\": \"Give us an update\", \"owner\": \"Priya\", \"due_date_text\": null, \"source_start_seconds\": 27.83, \"source_end_seconds\": 32.42}, {\"description\": \"Send your interview notes to the hiring manager today\", \"owner\": \"Alex\", \"due_date_text\": null, \"source_start_seconds\": 109.68, \"source_end_seconds\": 113.51}, {\"description\": \"Really update it at some point\", \"owner\": \"Someone\", \"due_date_text\": null, \"source_start_seconds\": 115.36, \"source_end_seconds\": 122.3}, {\"description\": \"Send me the mobile team's cloud costs\", \"owner\": \"Sam\", \"due_date_text\": \"Wednesday\", \"source_start_seconds\": 138.11, \"source_end_seconds\": 142.47}], \"decisions\": [{\"description\": \"Move the first candidate to the final round\", \"source_start_seconds\": 105.38, \"source_end_seconds\": 109.08}]}"
+  ],
+  "actions": [
+    {
+      "description": "Finish the database migration by Friday, including the rollback test",
+      "owner": "Alex",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 18.58,
+      "source_end_seconds": 24.52,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Give us an update",
+      "owner": "Priya",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 27.83,
+      "source_end_seconds": 32.42,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Send your interview notes to the hiring manager today",
+      "owner": "Alex",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 109.68,
+      "source_end_seconds": 113.51,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Really update it at some point",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 115.36,
+      "source_end_seconds": 122.3,
+      "flags": [
+        "missing_due_date",
+        "missing_owner",
+        "owner_unclear"
+      ]
+    },
+    {
+      "description": "Send me the mobile team's cloud costs",
+      "owner": "Sam",
+      "due_date": "2026-11-25",
+      "due_date_text": "Wednesday",
+      "source_start_seconds": 138.11,
+      "source_end_seconds": 142.47,
+      "flags": []
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Move the first candidate to the final round",
+      "source_start_seconds": 105.38,
+      "source_end_seconds": 109.08
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 5,
+    "actions_expected": 7,
+    "actions_matched": 3,
+    "action_precision": 0.6,
+    "action_recall": 0.42857142857142855,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.3333333333333333,
+    "decisions_predicted": 1,
+    "decision_precision": 1.0,
+    "decision_recall": 0.5
+  }
+}

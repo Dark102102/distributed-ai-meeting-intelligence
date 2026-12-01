@@ -1,0 +1,64 @@
+{
+  "model": "rules",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 300,
+  "timing": {
+    "windows": "1",
+    "extract_seconds": "0.0",
+    "model_load_seconds": "0.0"
+  },
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Give us an update\", \"owner\": \"Priya\", \"due_date_text\": null, \"source_start_seconds\": 27.0, \"source_end_seconds\": 33.0}, {\"description\": \"Send your interview notes to the hiring manager today\", \"owner\": \"Alex\", \"due_date_text\": null, \"source_start_seconds\": 109.64, \"source_end_seconds\": 114.08}, {\"description\": \"Really update it at some point\", \"owner\": \"Someone\", \"due_date_text\": null, \"source_start_seconds\": 120.0, \"source_end_seconds\": 123.0}], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Give us an update",
+      "owner": "Priya",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 27.0,
+      "source_end_seconds": 33.0,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Send your interview notes to the hiring manager today",
+      "owner": "Alex",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 109.64,
+      "source_end_seconds": 114.08,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Really update it at some point",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 120.0,
+      "source_end_seconds": 123.0,
+      "flags": [
+        "missing_due_date",
+        "missing_owner",
+        "owner_unclear"
+      ]
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 3,
+    "actions_expected": 7,
+    "actions_matched": 1,
+    "action_precision": 0.3333333333333333,
+    "action_recall": 0.14285714285714285,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.0,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

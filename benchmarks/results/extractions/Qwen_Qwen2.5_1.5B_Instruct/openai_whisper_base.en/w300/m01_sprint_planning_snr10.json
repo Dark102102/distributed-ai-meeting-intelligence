@@ -1,0 +1,70 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 300,
+  "timing": {
+    "windows": "1",
+    "extract_seconds": "29.3",
+    "model_load_seconds": "10.3"
+  },
+  "raw_outputs": [
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Finish the database migration\",\n      \"owner\": \"Alex\",\n      \"due_date_text\": \"Friday\",\n      \"source_start_seconds\": 12.0\n    },\n    {\n      \"description\": \"Update the documentation for the public API\",\n      \"owner\": null,\n      \"due_date_text\": null,\n      \"source_start_seconds\": 120.0\n    },\n    {\n      \"description\": \"Write the release notes\",\n      \"owner\": \"Sam\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 150.5\n    },\n    {\n      \"description\": \"Investigate the memory problem\",\n      \"owner\": \"Jordan\",\n      \"due_date_text\": \"Thursday\",\n      \"source_start_seconds\": 143.0\n    }\n  ],\n  \"decisions\": []\n}"
+  ],
+  "actions": [
+    {
+      "description": "Finish the database migration",
+      "owner": "Alex",
+      "due_date": "2026-11-27",
+      "due_date_text": "Friday",
+      "source_start_seconds": 12.0,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Update the documentation for the public API",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 120.0,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date",
+        "missing_owner"
+      ]
+    },
+    {
+      "description": "Investigate the memory problem",
+      "owner": "Jordan",
+      "due_date": "2026-11-26",
+      "due_date_text": "Thursday",
+      "source_start_seconds": 143.0,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Write the release notes",
+      "owner": "Sam",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 150.5,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [],
+  "metrics": {
+    "actions_predicted": 4,
+    "actions_expected": 7,
+    "actions_matched": 3,
+    "action_precision": 0.75,
+    "action_recall": 0.42857142857142855,
+    "suggestions_wrongly_extracted": 1,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.6666666666666666,
+    "decisions_predicted": 0,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

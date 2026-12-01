@@ -1,0 +1,110 @@
+{
+  "id": "m02_standup",
+  "title": "Daily standup (3 speakers, relative dates resolved against the meeting date)",
+  "meeting_date": "2026-11-24",
+  "duration_seconds": 53.61,
+  "lines": [
+    {
+      "speaker": "Nina",
+      "start": 0.5,
+      "end": 3.54,
+      "text": "Quick standup today. Omar, you go first."
+    },
+    {
+      "speaker": "Omar",
+      "start": 4.14,
+      "end": 9.37,
+      "text": "Yesterday I fixed the login timeout bug. Today I'm working on the password reset emails."
+    },
+    {
+      "speaker": "Nina",
+      "start": 9.97,
+      "end": 12.77,
+      "text": "Is the reset email feature on track for Thursday?"
+    },
+    {
+      "speaker": "Omar",
+      "start": 13.37,
+      "end": 16.93,
+      "text": "Yes, I will finish the password reset emails by Thursday."
+    },
+    {
+      "speaker": "Grace",
+      "start": 17.53,
+      "end": 23.05,
+      "text": "I'm blocked on the payment integration. I still don't have the API keys from the vendor."
+    },
+    {
+      "speaker": "Nina",
+      "start": 23.65,
+      "end": 28.11,
+      "text": "Okay, I will contact the vendor today and ask for the API keys."
+    },
+    {
+      "speaker": "Grace",
+      "start": 28.71,
+      "end": 33.28,
+      "text": "Thanks. In the meantime I'll write the unit tests for the payment module."
+    },
+    {
+      "speaker": "Nina",
+      "start": 33.88,
+      "end": 40.11,
+      "text": "Sounds good. Also, we decided to skip the Friday demo this week, since half the team is out."
+    },
+    {
+      "speaker": "Omar",
+      "start": 40.71,
+      "end": 41.45,
+      "text": "Makes sense."
+    },
+    {
+      "speaker": "Nina",
+      "start": 42.05,
+      "end": 47.0,
+      "text": "Grace, can you also review Omar's pull request for the login fix by tomorrow?"
+    },
+    {
+      "speaker": "Grace",
+      "start": 47.6,
+      "end": 49.94,
+      "text": "Sure, I'll review it by tomorrow."
+    },
+    {
+      "speaker": "Nina",
+      "start": 50.54,
+      "end": 53.01,
+      "text": "Great, that's it. Thanks everyone."
+    }
+  ],
+  "reference_text": "Quick standup today. Omar, you go first. Yesterday I fixed the login timeout bug. Today I'm working on the password reset emails. Is the reset email feature on track for Thursday? Yes, I will finish the password reset emails by Thursday. I'm blocked on the payment integration. I still don't have the API keys from the vendor. Okay, I will contact the vendor today and ask for the API keys. Thanks. In the meantime I'll write the unit tests for the payment module. Sounds good. Also, we decided to skip the Friday demo this week, since half the team is out. Makes sense. Grace, can you also review Omar's pull request for the login fix by tomorrow? Sure, I'll review it by tomorrow. Great, that's it. Thanks everyone.",
+  "expected": {
+    "actions": [
+      {
+        "description": "Finish the password reset emails",
+        "owner": "Omar",
+        "due_date_text": "Thursday"
+      },
+      {
+        "description": "Contact the vendor and ask for the API keys",
+        "owner": "Nina",
+        "due_date_text": "today"
+      },
+      {
+        "description": "Write the unit tests for the payment module",
+        "owner": "Grace",
+        "due_date_text": null
+      },
+      {
+        "description": "Review Omar's pull request for the login fix",
+        "owner": "Grace",
+        "due_date_text": "tomorrow"
+      }
+    ],
+    "not_actions": [],
+    "decisions": [
+      "Skip the Friday demo this week"
+    ],
+    "optional_decisions": []
+  }
+}

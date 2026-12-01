@@ -1,0 +1,105 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 120,
+  "timing": {
+    "windows": "2",
+    "extract_seconds": "69.3",
+    "model_load_seconds": "302.3"
+  },
+  "raw_outputs": [
+    "{\"actions\": [\n  {\"description\": \"Finish the database migration by Friday\", \"owner\": \"Alex\", \"due_date_text\": \"Friday\", \"source_start_seconds\": 18.0},\n  {\"description\": \"Set up a short meeting with the support team\", \"owner\": \"Priya\", \"due_date_text\": null, \"source_start_seconds\": 45.0},\n  {\"description\": \"Send interview notes to the hiring manager\", \"owner\": \"Sam\", \"due_date_text\": null, \"source_start_seconds\": 100.2},\n  {\"description\": \"Investigate the memory problem in the load testing environment\", \"owner\": \"Jordan\", \"due_date_text\": \"Thursday\", \"source_start_seconds\": 86.4}\n], \"decisions\": [\n  {\"description\": \"Release the mobile data to the pilot customers on Wednesday\", \"source_start_seconds\": 73.2}\n]}",
+    "{\"actions\": [\n  {\"description\": \"Send cloud costs\", \"owner\": \"Sam\", \"due_date_text\": \"Wednesday\", \"source_start_seconds\": 138.0},\n  {\"description\": \"Prepare budget summary\", \"owner\": \"Alex\", \"due_date_text\": null, \"source_start_seconds\": 150.5},\n  {\"description\": \"Prepare budget summary\", \"owner\": \"I\", \"due_date_text\": null, \"source_start_seconds\": 150.5},\n  {\"description\": \"Investigate memory problem\", \"owner\": \"Jordan\", \"due_date_text\": null, \"source_start_seconds\": 154.6}],\n \"decisions\": [\n  {\"description\": \"Come back to documentation next sprint\", \"source_start_seconds\": 123.0}]}"
+  ],
+  "actions": [
+    {
+      "description": "Finish the database migration",
+      "owner": "Alex",
+      "due_date": "2026-11-27",
+      "due_date_text": "Friday",
+      "source_start_seconds": 18.0,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Set up a short meeting with the support team",
+      "owner": "Priya",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 45.0,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Investigate the memory problem in the load testing environment",
+      "owner": "Jordan",
+      "due_date": "2026-11-26",
+      "due_date_text": "Thursday",
+      "source_start_seconds": 86.4,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Send interview notes to the hiring manager",
+      "owner": "Sam",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 100.2,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Send cloud costs",
+      "owner": "Sam",
+      "due_date": "2026-11-25",
+      "due_date_text": "Wednesday",
+      "source_start_seconds": 138.0,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Prepare budget summary",
+      "owner": "Alex",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 150.5,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate",
+        "missing_due_date",
+        "owner_unclear"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Release the mobile data to the pilot customers on Wednesday",
+      "source_start_seconds": 73.2,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Come back to documentation next sprint",
+      "source_start_seconds": 123.0,
+      "source_end_seconds": null
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 6,
+    "actions_expected": 7,
+    "actions_matched": 6,
+    "action_precision": 1.0,
+    "action_recall": 0.8571428571428571,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 0.6666666666666666,
+    "due_text_accuracy": 0.5,
+    "decisions_predicted": 1,
+    "decision_precision": 1.0,
+    "decision_recall": 0.5
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "model": "openai/whisper-small.en",
+  "audio": "m03_website_sync.mp3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Thanks for joining the Marketing Website Sync, let's start with the launch timeline."
+    },
+    {
+      "start": 6.0,
+      "end": 11.0,
+      "text": "The content is about 80% done, the product pages still need final copy."
+    },
+    {
+      "start": 11.0,
+      "end": 16.0,
+      "text": "Elena, please finish the final copy for the product pages by next Tuesday."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "I can do that."
+    },
+    {
+      "start": 18.0,
+      "end": 24.0,
+      "text": "On the engineering side, the site is slow on mobile, image sizes are the main problem."
+    },
+    {
+      "start": 24.0,
+      "end": 30.0,
+      "text": "Maybe we should try a content delivery network. I'm not sure it's worth the cost, though."
+    },
+    {
+      "start": 30.0,
+      "end": 37.0,
+      "text": "Let's not decide on that today. Raj, could you compress the images on the homepage and measure the load time again?"
+    },
+    {
+      "start": 37.0,
+      "end": 43.0,
+      "text": "Yes, I'll compress the homepage images and share the new load times by the end of the week."
+    },
+    {
+      "start": 43.0,
+      "end": 47.0,
+      "text": "I wonder if we should also translate the site into Spanish."
+    },
+    {
+      "start": 47.0,
+      "end": 51.0,
+      "text": "That's a good question for next quarter, not now."
+    },
+    {
+      "start": 51.0,
+      "end": 56.0,
+      "text": "For the launch date, we agreed to launch the new website on the 15th of January."
+    },
+    {
+      "start": 56.0,
+      "end": 60.0,
+      "text": "Then I'll need to update the press release with the new date."
+    },
+    {
+      "start": 58.0,
+      "end": 63.2,
+      "text": "yes Hannah please update the press"
+    },
+    {
+      "start": 63.2,
+      "end": 67.32,
+      "text": "release with the launch date should someone check the legal text in the"
+    },
+    {
+      "start": 67.32,
+      "end": 72.44,
+      "text": "footer it hasn't been reviewed in a year good catch I'll ask the legal team to"
+    },
+    {
+      "start": 72.44,
+      "end": 78.04,
+      "text": "review the footer text one more thing the analytics dashboard is broken I"
+    },
+    {
+      "start": 78.04,
+      "end": 84.2,
+      "text": "think it's a tracking code issue okay Raj please fix the analytics tracking"
+    },
+    {
+      "start": 84.2,
+      "end": 91.361,
+      "text": "code off to the images got it great thanks everyone see you next week"
+    }
+  ]
+}

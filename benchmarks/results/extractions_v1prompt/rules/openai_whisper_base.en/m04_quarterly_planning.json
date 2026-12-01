@@ -1,0 +1,52 @@
+{
+  "model": "rules",
+  "transcript_source": "openai/whisper-base.en",
+  "raw_outputs": [
+    "{\"actions\": [{\"description\": \"Let the sales team know about the change before the weekend\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 138.36, \"source_end_seconds\": 142.84}, {\"description\": \"Book the conference centre and send the calendar invitation to the whole\", \"owner\": \"Zoe\", \"due_date_text\": null, \"source_start_seconds\": 278.24, \"source_end_seconds\": 282.84}], \"decisions\": [{\"description\": \"Build a self-service password reset page this quarter\", \"source_start_seconds\": 178.16, \"source_end_seconds\": 182.36}]}",
+    "{\"actions\": [], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Let the sales team know about the change before the weekend",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 138.36,
+      "source_end_seconds": 142.84,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Book the conference centre and send the calendar invitation to the whole",
+      "owner": "Zoe",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 278.24,
+      "source_end_seconds": 282.84,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Build a self-service password reset page this quarter",
+      "source_start_seconds": 178.16,
+      "source_end_seconds": 182.36
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 2,
+    "actions_expected": 12,
+    "actions_matched": 2,
+    "action_precision": 1.0,
+    "action_recall": 0.16666666666666666,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 1.0,
+    "due_text_accuracy": 0.0,
+    "decisions_predicted": 1,
+    "decision_precision": 1.0,
+    "decision_recall": 0.25
+  }
+}

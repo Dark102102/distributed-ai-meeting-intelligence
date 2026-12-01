@@ -1,0 +1,6 @@
+model,transcripts,meeting,windows,extract_seconds,model_load_seconds,malformed_windows,dropped_items,ungrounded_items,actions_predicted,actions_expected,actions_matched,action_precision,action_recall,suggestions_wrongly_extracted,owner_accuracy,due_text_accuracy,decisions_predicted,decision_precision,decision_recall
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m01_sprint_planning,1,44.1,10.3,0,0,0,6,7,5,0.833,0.714,0,0.8,0.8,0,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m01_sprint_planning_snr10,1,29.3,10.3,0,0,0,4,7,3,0.75,0.429,1,1.0,0.667,0,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m02_standup,1,46.1,10.3,0,0,0,5,4,4,0.8,1.0,0,0.5,0.75,1,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m03_website_sync,1,34.5,10.3,0,0,0,3,5,3,1.0,0.6,0,1.0,1.0,2,0.5,1.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m04_quarterly_planning,2,106.7,10.3,0,0,0,7,12,7,1.0,0.583,0,0.857,0.429,5,0.2,0.25

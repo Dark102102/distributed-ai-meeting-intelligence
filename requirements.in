@@ -1,0 +1,14 @@
+# Runtime dependencies (compile to requirements.txt with:
+#   uv pip compile requirements.in --universal --python-version 3.12 -o requirements.txt)
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2.7
+pydantic-settings>=2.3
+sqlalchemy>=2.0.30
+psycopg[binary]>=3.2
+celery[redis]>=5.4
+redis>=5.0
+mutagen>=1.47
+google-cloud-storage>=2.17
+httpx

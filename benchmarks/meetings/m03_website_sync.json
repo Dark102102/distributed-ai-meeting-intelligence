@@ -1,0 +1,44 @@
+{
+  "id": "m03_website_sync",
+  "title": "Website project sync (4 speakers, suggestions that are not tasks, no meeting date)",
+  "meeting_date": null,
+  "voices": {"Chris": "Daniel", "Elena": "Samantha", "Raj": "Rishi", "Hannah": "Karen"},
+  "lines": [
+    ["Chris", "Thanks for joining the marketing website sync. Let's start with the launch timeline."],
+    ["Elena", "The content is about eighty percent done. The product pages still need final copy."],
+    ["Chris", "Elena, please finish the final copy for the product pages by next Tuesday."],
+    ["Elena", "I can do that."],
+    ["Raj", "On the engineering side, the site is slow on mobile. Image sizes are the main problem."],
+    ["Hannah", "Maybe we should try a content delivery network. I'm not sure it's worth the cost, though."],
+    ["Chris", "Let's not decide on that today. Raj, could you compress the images on the home page and measure the load time again?"],
+    ["Raj", "Yes, I'll compress the home page images and share the new load times by the end of the week."],
+    ["Hannah", "I wonder if we should also translate the site into Spanish."],
+    ["Chris", "That's a good question for next quarter. Not now."],
+    ["Chris", "For the launch date, we agreed to launch the new website on January 15."],
+    ["Hannah", "Then I'll need to update the press release with the new date."],
+    ["Chris", "Yes, Hannah, please update the press release with the launch date."],
+    ["Elena", "Should someone check the legal text in the footer? It hasn't been reviewed in a year."],
+    ["Chris", "Good catch. I'll ask the legal team to review the footer text."],
+    ["Raj", "One more thing. The analytics dashboard is broken. I think it's a tracking code issue."],
+    ["Chris", "Okay. Raj, please fix the analytics tracking code after the images."],
+    ["Raj", "Got it."],
+    ["Chris", "Great. Thanks everyone, see you next week."]
+  ],
+  "expected": {
+    "actions": [
+      {"description": "Finish the final copy for the product pages", "owner": "Elena", "due_date_text": "next Tuesday"},
+      {"description": "Compress the home page images and share the new load times", "owner": "Raj", "due_date_text": "the end of the week"},
+      {"description": "Update the press release with the launch date", "owner": "Hannah", "due_date_text": null},
+      {"description": "Ask the legal team to review the footer text", "owner": "Chris", "due_date_text": null},
+      {"description": "Fix the analytics tracking code", "owner": "Raj", "due_date_text": null}
+    ],
+    "not_actions": [
+      "Try a content delivery network",
+      "Translate the site into Spanish"
+    ],
+    "decisions": [
+      "Launch the new website on January 15"
+    ],
+    "optional_decisions": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 120,
+  "timing": {
+    "windows": "2",
+    "extract_seconds": "107.1",
+    "model_load_seconds": "302.3"
+  },
+  "raw_outputs": [
+    "{\"actions\": [\n  {\"description\": \"Finish database migration by Friday\", \"owner\": \"Alex\", \"due_date_text\": \"Friday\", \"source_start_seconds\": 18.5},\n  {\"description\": \"Set up a meeting with the support team\", \"owner\": \"Priya\", \"due_date_text\": null, \"source_start_seconds\": 49.4},\n  {\"description\": \"Investigate memory problem in load testing environment\", \"owner\": \"Jordan\", \"due_date_text\": \"Thursday\", \"source_start_seconds\": 87.9},\n  {\"description\": \"Send interview notes to the hiring manager\", \"owner\": \"Alex\", \"due_date_text\": null, \"source_start_seconds\": 109.4},\n  {\"description\": \"Update public API documentation\", \"owner\": \"someone\", \"due_date_text\": null, \"source_start_seconds\": 115.3}],\n \"decisions\": [\n  {\"description\": \"Release the mobile beta to the pilot customers on Wednesday\", \"source_start_seconds\": 77.5},\n  {\"description\": \"Release the mobile beta to the pilot customers on Wednesday\", \"source_start_seconds\": 77.5}]}",
+    "{\"actions\": [\n  {\"description\": \"Send cloud costs\", \"owner\": \"Sam\", \"due_date_text\": \"Wednesday\", \"source_start_seconds\": 137.6},\n  {\"description\": \"Prepare budget summary\", \"owner\": \"Me\", \"due_date_text\": null, \"source_start_seconds\": 154.3},\n  {\"description\": \"Finish migration\", \"owner\": \"Alex\", \"due_date_text\": \"Friday\", \"source_start_seconds\": 144.0},\n  {\"description\": \"Schedule support team meeting\", \"owner\": \"Priya\", \"due_date_text\": null, \"source_start_seconds\": 150.1},\n  {\"description\": \"Write release notes\", \"owner\": \"Sam\", \"due_date_text\": null, \"source_start_seconds\": 150.1},\n  {\"description\": \"Investigate memory problem\", \"owner\": \"Jordan\", \"due_date_text\": null, \"source_start_seconds\": 154.3}\n], \"decisions\": []}"
+  ],
+  "actions": [
+    {
+      "description": "Finish database migration",
+      "owner": "Alex",
+      "due_date": "2026-11-27",
+      "due_date_text": "Friday",
+      "source_start_seconds": 18.5,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Set up a meeting with the support team",
+      "owner": "Priya",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 49.4,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate",
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Investigate memory problem in load testing environment",
+      "owner": "Jordan",
+      "due_date": "2026-11-26",
+      "due_date_text": "Thursday",
+      "source_start_seconds": 87.9,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Send interview notes to the hiring manager",
+      "owner": "Alex",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 109.4,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Update public API documentation",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 115.3,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date",
+        "missing_owner",
+        "owner_unclear"
+      ]
+    },
+    {
+      "description": "Send cloud costs",
+      "owner": "Sam",
+      "due_date": "2026-11-25",
+      "due_date_text": "Wednesday",
+      "source_start_seconds": 137.6,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Write release notes",
+      "owner": "Sam",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 150.1,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Prepare budget summary",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 154.3,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date",
+        "missing_owner",
+        "owner_unclear"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Release the mobile beta to the pilot customers on Wednesday",
+      "source_start_seconds": 77.5,
+      "source_end_seconds": null
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 8,
+    "actions_expected": 7,
+    "actions_matched": 7,
+    "action_precision": 0.875,
+    "action_recall": 1.0,
+    "suggestions_wrongly_extracted": 1,
+    "owner_accuracy": 0.8571428571428571,
+    "due_text_accuracy": 0.42857142857142855,
+    "decisions_predicted": 1,
+    "decision_precision": 1.0,
+    "decision_recall": 0.5
+  }
+}

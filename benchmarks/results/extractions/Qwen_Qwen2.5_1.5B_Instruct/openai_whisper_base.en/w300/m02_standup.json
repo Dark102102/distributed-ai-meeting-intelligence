@@ -1,0 +1,88 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 300,
+  "timing": {
+    "windows": "1",
+    "extract_seconds": "46.1",
+    "model_load_seconds": "10.3"
+  },
+  "raw_outputs": [
+    "{\n  \"actions\": [\n    {\n      \"description\": \"Fix the login timeout bug\",\n      \"owner\": \"Omer\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 4.1\n    },\n    {\n      \"description\": \"Work on password reset emails\",\n      \"owner\": \"Omar\",\n      \"due_date_text\": \"Thursday\",\n      \"source_start_seconds\": 6.8\n    },\n    {\n      \"description\": \"Finish the password reset emails by Thursday\",\n      \"owner\": \"Omar\",\n      \"due_date_text\": \"Thursday\",\n      \"source_start_seconds\": 10.1\n    },\n    {\n      \"description\": \"Contact the vendor for API keys\",\n      \"owner\": \"Grace\",\n      \"due_date_text\": \"today\",\n      \"source_start_seconds\": 13.2\n    },\n    {\n      \"description\": \"Write unit tests for the payment module\",\n      \"owner\": \"Grace\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 23.5\n    },\n    {\n      \"description\": \"Skip the Friday demo this week\",\n      \"owner\": \"Grace\",\n      \"due_date_text\": null,\n      \"source_start_seconds\": 33.9\n    }\n  ],\n  \"decisions\": [\n    {\n      \"description\": \"Review Omar's pull request for the large and fixed by tomorrow\",\n      \"owner\": \"Grace\",\n      \"due_date_text\": \"tomorrow\",\n      \"source_start_seconds\": 47.4\n    }\n  ]\n}"
+  ],
+  "actions": [
+    {
+      "description": "Fix the login timeout bug",
+      "owner": "Omer",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 4.1,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Work on password reset emails",
+      "owner": "Omar",
+      "due_date": "2026-11-26",
+      "due_date_text": "Thursday",
+      "source_start_seconds": 6.8,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate"
+      ]
+    },
+    {
+      "description": "Contact the vendor for API keys",
+      "owner": "Grace",
+      "due_date": "2026-11-24",
+      "due_date_text": "today",
+      "source_start_seconds": 13.2,
+      "source_end_seconds": null,
+      "flags": []
+    },
+    {
+      "description": "Write unit tests for the payment module",
+      "owner": "Grace",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 23.5,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Skip the Friday demo this week",
+      "owner": "Grace",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 33.9,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Review Omar's pull request for the large and fixed by tomorrow",
+      "source_start_seconds": 47.4,
+      "source_end_seconds": null
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 5,
+    "actions_expected": 4,
+    "actions_matched": 4,
+    "action_precision": 0.8,
+    "action_recall": 1.0,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 0.5,
+    "due_text_accuracy": 0.75,
+    "decisions_predicted": 1,
+    "decision_precision": 0.0,
+    "decision_recall": 0.0
+  }
+}

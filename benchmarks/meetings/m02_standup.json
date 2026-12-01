@@ -1,0 +1,33 @@
+{
+  "id": "m02_standup",
+  "title": "Daily standup (3 speakers, relative dates resolved against the meeting date)",
+  "meeting_date": "2026-11-24",
+  "voices": {"Nina": "Moira", "Omar": "Aman", "Grace": "Tessa"},
+  "lines": [
+    ["Nina", "Quick standup today. Omar, you go first."],
+    ["Omar", "Yesterday I fixed the login timeout bug. Today I'm working on the password reset emails."],
+    ["Nina", "Is the reset email feature on track for Thursday?"],
+    ["Omar", "Yes, I will finish the password reset emails by Thursday."],
+    ["Grace", "I'm blocked on the payment integration. I still don't have the API keys from the vendor."],
+    ["Nina", "Okay, I will contact the vendor today and ask for the API keys."],
+    ["Grace", "Thanks. In the meantime I'll write the unit tests for the payment module."],
+    ["Nina", "Sounds good. Also, we decided to skip the Friday demo this week, since half the team is out."],
+    ["Omar", "Makes sense."],
+    ["Nina", "Grace, can you also review Omar's pull request for the login fix by tomorrow?"],
+    ["Grace", "Sure, I'll review it by tomorrow."],
+    ["Nina", "Great, that's it. Thanks everyone."]
+  ],
+  "expected": {
+    "actions": [
+      {"description": "Finish the password reset emails", "owner": "Omar", "due_date_text": "Thursday"},
+      {"description": "Contact the vendor and ask for the API keys", "owner": "Nina", "due_date_text": "today"},
+      {"description": "Write the unit tests for the payment module", "owner": "Grace", "due_date_text": null},
+      {"description": "Review Omar's pull request for the login fix", "owner": "Grace", "due_date_text": "tomorrow"}
+    ],
+    "not_actions": [],
+    "decisions": [
+      "Skip the Friday demo this week"
+    ],
+    "optional_decisions": []
+  }
+}

@@ -1,0 +1,16 @@
+model,transcripts,meeting,windows,extract_seconds,malformed_windows,dropped_items,model_load_seconds,actions_predicted,actions_expected,actions_matched,action_precision,action_recall,suggestions_wrongly_extracted,owner_accuracy,due_text_accuracy,decisions_predicted,decision_precision,decision_recall
+rules,openai/whisper-base.en,m01_sprint_planning,1,0.0,0,0,0.0,2,7,1,0.5,0.143,0,1.0,0.0,0,0.0,0.0
+rules,openai/whisper-base.en,m01_sprint_planning_snr10,1,0.0,0,0,0.0,3,7,1,0.333,0.143,0,1.0,0.0,0,0.0,0.0
+rules,openai/whisper-base.en,m02_standup,1,0.0,0,0,0.0,1,4,1,1.0,0.25,0,1.0,1.0,0,0.0,0.0
+rules,openai/whisper-base.en,m03_website_sync,1,0.0,0,0,0.0,1,5,1,1.0,0.2,0,1.0,1.0,0,0.0,0.0
+rules,openai/whisper-base.en,m04_quarterly_planning,2,0.0,0,0,0.0,2,12,2,1.0,0.167,0,1.0,0.0,1,1.0,0.25
+Qwen/Qwen2.5-0.5B-Instruct,openai/whisper-base.en,m01_sprint_planning,1,14.8,0,5,91.8,0,7,0,0.0,0.0,0,,,5,0.0,0.0
+Qwen/Qwen2.5-0.5B-Instruct,openai/whisper-base.en,m01_sprint_planning_snr10,1,4.3,1,0,91.8,0,7,0,0.0,0.0,0,,,0,0.0,0.0
+Qwen/Qwen2.5-0.5B-Instruct,openai/whisper-base.en,m02_standup,1,14.9,0,0,91.8,0,4,0,0.0,0.0,0,,,4,0.0,0.0
+Qwen/Qwen2.5-0.5B-Instruct,openai/whisper-base.en,m03_website_sync,1,16.5,0,0,91.8,0,5,0,0.0,0.0,0,,,11,0.091,1.0
+Qwen/Qwen2.5-0.5B-Instruct,openai/whisper-base.en,m04_quarterly_planning,2,13.4,0,1,91.8,0,12,0,0.0,0.0,0,,,5,0.2,0.25
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m01_sprint_planning,1,25.3,0,0,253.9,3,7,3,1.0,0.429,0,1.0,0.667,0,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m01_sprint_planning_snr10,1,17.2,0,0,253.9,2,7,2,1.0,0.286,0,1.0,0.5,0,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m02_standup,1,31.7,0,0,253.9,4,4,4,1.0,1.0,0,0.5,0.5,1,1.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m03_website_sync,1,16.4,0,0,253.9,2,5,2,1.0,0.4,0,0.5,0.5,0,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,openai/whisper-base.en,m04_quarterly_planning,2,55.8,0,0,253.9,7,12,5,0.714,0.417,1,0.4,0.6,0,0.0,0.0

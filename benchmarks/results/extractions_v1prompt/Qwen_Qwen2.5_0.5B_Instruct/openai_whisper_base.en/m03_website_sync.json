@@ -1,0 +1,78 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "transcript_source": "openai/whisper-base.en",
+  "raw_outputs": [
+    "{\"actions\": [], \"decisions\": [{\"description\": \"Elena, please finish the final copy for the product pages by next Tuesday.\", \"source_start_seconds\": 6.2}, {\"description\": \"I can do that.\", \"source_start_seconds\": 11.6}, {\"description\": \"On the engineering side, the site is slow on mobile, image sizes are the main problem.\", \"source_start_seconds\": 16.8}, {\"description\": \"Let's not decide on that today, Raj, could you compress the images on the home page\\nand measure the load time again?\", \"source_start_seconds\": 25.1}, {\"description\": \"Yes, I'll compress the home page images and share the new load times by the end of the week.\", \"source_start_seconds\": 30.0}, {\"description\": \"For the launch date, we agreed to launch the new website on 15 January.\", \"source_start_seconds\": 52.0}, {\"description\": \"Then I'll need to update the press release with the new day.\", \"source_start_seconds\": 57.3}, {\"description\": \"update the press release with the new date.\", \"source_start_seconds\": 58.0}, {\"description\": \"Should someone check the legal text in the footer, it hasn't been reviewed in a year.\", \"source_start_seconds\": 70.3}, {\"description\": \"Good catch, I'll ask the legal team to review the footer text.\", \"source_start_seconds\": 74.7}, {\"description\": \"One more thing, the in-alitix dashboard is broken, I think it's a tracking code issue.\", \"source_start_seconds\": 80.6}]}"
+  ],
+  "actions": [],
+  "decisions": [
+    {
+      "description": "Elena, please finish the final copy for the product pages by next Tuesday",
+      "source_start_seconds": 6.2,
+      "source_end_seconds": null
+    },
+    {
+      "description": "I can do that",
+      "source_start_seconds": 11.6,
+      "source_end_seconds": null
+    },
+    {
+      "description": "On the engineering side, the site is slow on mobile, image sizes are the main problem",
+      "source_start_seconds": 16.8,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Let's not decide on that today, Raj, could you compress the images on the home page and measure the load time again",
+      "source_start_seconds": 25.1,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Yes, I'll compress the home page images and share the new load times by the end of the week",
+      "source_start_seconds": 30.0,
+      "source_end_seconds": null
+    },
+    {
+      "description": "For the launch date, we agreed to launch the new website on 15 January",
+      "source_start_seconds": 52.0,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Then I'll need to update the press release with the new day",
+      "source_start_seconds": 57.3,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Update the press release with the new date",
+      "source_start_seconds": 58.0,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Should someone check the legal text in the footer, it hasn't been reviewed in a year",
+      "source_start_seconds": 70.3,
+      "source_end_seconds": null
+    },
+    {
+      "description": "Good catch, I'll ask the legal team to review the footer text",
+      "source_start_seconds": 74.7,
+      "source_end_seconds": null
+    },
+    {
+      "description": "One more thing, the in-alitix dashboard is broken, I think it's a tracking code issue",
+      "source_start_seconds": 80.6,
+      "source_end_seconds": null
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 0,
+    "actions_expected": 5,
+    "actions_matched": 0,
+    "action_precision": 0.0,
+    "action_recall": 0.0,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": null,
+    "due_text_accuracy": null,
+    "decisions_predicted": 11,
+    "decision_precision": 0.09090909090909091,
+    "decision_recall": 1.0
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "transcript_source": "openai/whisper-base.en",
+  "window_seconds": 120,
+  "timing": {
+    "windows": "1",
+    "extract_seconds": "76.3",
+    "model_load_seconds": "302.3"
+  },
+  "raw_outputs": [
+    "{\"actions\": [\n  {\"description\": \"Finish the final copy for the product pages\", \"owner\": \"Elena\", \"due_date_text\": \"next Tuesday\", \"source_start_seconds\": 11.6},\n  {\"description\": \"Compress the home page images\", \"owner\": \"Raj\", \"due_date_text\": null, \"source_start_seconds\": 30.0},\n  {\"description\": \"Measure the load time again\", \"owner\": \"Raj\", \"due_date_text\": null, \"source_start_seconds\": 35.6},\n  {\"description\": \"Update the press release with the new launch date\", \"owner\": \"Hannah\", \"due_date_text\": null, \"source_start_seconds\": 57.3},\n  {\"description\": \"Update the press release with the new date\", \"owner\": \"Hannah\", \"due_date_text\": null, \"source_start_seconds\": 58.0},\n  {\"description\": \"Update the press release with the launch date\", \"owner\": \"Hannah\", \"due_date_text\": null, \"source_start_seconds\": 60.6},\n  {\"description\": \"Review the footer text\", \"owner\": \"Rosa\", \"due_date_text\": null, \"source_start_seconds\": 56.3},\n  {\"description\": \"Fix the analytics tracking code\", \"owner\": \"Raj\", \"due_date_text\": null, \"source_start_seconds\": 86.5}\n], \"decisions\": [\n  {\"description\": \"Launch the new website on 15 January\", \"source_start_seconds\": 52.0}\n]}"
+  ],
+  "actions": [
+    {
+      "description": "Finish the final copy for the product pages",
+      "owner": "Elena",
+      "due_date": null,
+      "due_date_text": "next Tuesday",
+      "source_start_seconds": 11.6,
+      "source_end_seconds": null,
+      "flags": [
+        "due_date_unresolved"
+      ]
+    },
+    {
+      "description": "Compress the home page images",
+      "owner": "Raj",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 30.0,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Measure the load time again",
+      "owner": "Raj",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 35.6,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Review the footer text",
+      "owner": null,
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 56.3,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date",
+        "missing_owner",
+        "owner_not_in_transcript"
+      ]
+    },
+    {
+      "description": "Update the press release with the new launch date",
+      "owner": "Hannah",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 57.3,
+      "source_end_seconds": null,
+      "flags": [
+        "merged_duplicate",
+        "missing_due_date"
+      ]
+    },
+    {
+      "description": "Fix the analytics tracking code",
+      "owner": "Raj",
+      "due_date": null,
+      "due_date_text": null,
+      "source_start_seconds": 86.5,
+      "source_end_seconds": null,
+      "flags": [
+        "missing_due_date"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "description": "Launch the new website on 15 January",
+      "source_start_seconds": 52.0,
+      "source_end_seconds": null
+    }
+  ],
+  "metrics": {
+    "actions_predicted": 6,
+    "actions_expected": 5,
+    "actions_matched": 5,
+    "action_precision": 0.8333333333333334,
+    "action_recall": 1.0,
+    "suggestions_wrongly_extracted": 0,
+    "owner_accuracy": 0.8,
+    "due_text_accuracy": 0.8,
+    "decisions_predicted": 1,
+    "decision_precision": 1.0,
+    "decision_recall": 1.0
+  }
+}

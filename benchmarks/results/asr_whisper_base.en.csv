@@ -1,0 +1,6 @@
+model,meeting,audio_seconds,chunks,asr_seconds,real_time_factor,wer,word_errors,reference_words,model_load_seconds
+openai/whisper-base.en,m01_sprint_planning,161.8,3,20.8,0.129,0.0161,7,434,19.4
+openai/whisper-base.en,m01_sprint_planning_snr10,162.0,3,20.8,0.128,0.0276,12,434,19.4
+openai/whisper-base.en,m02_standup,53.6,1,6.1,0.114,0.0667,9,135,19.4
+openai/whisper-base.en,m03_website_sync,91.4,2,11.3,0.124,0.0488,12,246,19.4
+openai/whisper-base.en,m04_quarterly_planning,327.0,6,58.2,0.178,0.0416,37,889,19.4
